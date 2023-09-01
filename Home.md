@@ -1,2 +1,1 @@
-
-ethtu
+About the Developers page link https://github.com/sandhya698/GDP-Project-Team06/wiki/About-the-Developers

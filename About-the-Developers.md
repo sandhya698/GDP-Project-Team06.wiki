@@ -26,7 +26,7 @@ github https://github.com/AparnaReddy37
 •	Areas of improvement – Public speaking and Interpersonal relations.
 •	Areas of interest – Cloud Computing and Artificial Intelligence.
 •	External experience and skills – I did not have any prior experience in the Software field but, with my curiosity I had done AWS (Amazon Web Services) and Python programming courses.
-## # ### github link https://github.com/praveennarni/praveennarni
+github link https://github.com/praveennarni/praveennarni
 
 •	Member name – Pooja Sri Ramineni
 •	Strengths – SQL, python, time management

@@ -7,13 +7,13 @@
 to learn the fundamentals of OS, and Citrix VDI administration.<br>
    **Github URL** - https://github.com/sandhya698/paladugu <br>
 
-•	Member name – Manoj Vamanaguntla
-•	Strengths – Adaptability, Strong work ethics, Effective Team member, 
-Technical Skills - SQL, Tableau, DBMS, GIT
-•	Areas of improvement – Enhanced Programming Skills, 
-•	Areas of interest – Creating data visualizations, Deep Data Analysis and exploration, Data analysis algorithms.
-•	External experience and skills – Worked as a DATA ANALYST for 4years in IpowerFour Technologies. Worked on Databases, data collection, Quality testing and training new team members for effective quality work.
-https://github.com/S560460/S560460
+**2. Member name** – Manoj Vamanaguntla<br>
+     **Strengths** – Adaptability, Strong work ethics, Effective Team member, 
+     **Technical Skills** - SQL, Tableau, DBMS, GIT
+     **Areas of improvement** – Enhanced Programming Skills, 
+     **Areas of interest** – Creating data visualizations, Deep Data Analysis and exploration, Data analysis algorithms.
+     **External experience and skills** – Worked as a DATA ANALYST for 4years in IpowerFour Technologies. Worked on Databases, data collection, Quality testing and training new team members for effective quality work.
+     **Github URL** - https://github.com/S560460/S560460
  
 •	Member name – Aparna Marepally
 •	Strengths – Problem-Solving Skills, Databases, MNHachine Learning

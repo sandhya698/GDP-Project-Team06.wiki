@@ -1,1 +1,1 @@
-About the Developers page link https://github.com/sandhya698/GDP-Project-Team06/wiki/About-the-Developers
+About the Developers - https://github.com/sandhya698/GDP-Project-Team06/wiki/About-the-Developers<br><br>

@@ -1,6 +1,6 @@
 
 **1. Member name** – Sandhya Paladugu. <br>
-   **Strengths** – DBMS, SQL, Tableau, Git, web development.<br>
+   &emsp;**Strengths** – DBMS, SQL, Tableau, Git, web development.<br>
    **Areas of improvement** – algorithms and data structures, Program solving skills.<br>
    **Areas of interest** – Data Engineering, Data Mining.<br>
    **External experience and skills** – Time management, I had 1.6 years of experience as a system administrator at DXC Technology from where I got 

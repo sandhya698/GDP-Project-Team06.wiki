@@ -1,5 +1,5 @@
 
-1. ### **Member name** – Sandhya Paladugu.
+**1. ** ### **Member name** – Sandhya Paladugu.
    ### **Strengths** – DBMS, SQL, Tableau, Git, web development.
    ### **Areas of improvement** – algorithms and data structures, Program solving skills.
    ### **Areas of interest** – Data Engineering, Data Mining.

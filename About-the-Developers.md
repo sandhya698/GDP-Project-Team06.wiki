@@ -11,7 +11,7 @@
      &emsp;**Technical Skills** - SQL, Tableau, DBMS, GIT<br>
      &emsp;**Areas of improvement** – Enhanced Programming Skills.<br> 
      &emsp;**Areas of interest** – Creating data visualizations, Deep Data Analysis and exploration, Data analysis algorithms.<br>
-     &emsp;**External experience and skills** – Worked as a DATA ANALYST for 4years in IpowerFour Technologies. Worked on Databases, data collection, Quality testing and training new team members for effective quality work.<br>
+     &emsp;**External experience and skills** – Worked as a DATA ANALYST for 4 years in IpowerFour Technologies. Worked on Databases, data collection, Quality testing and training new team members for effective quality work.<br>
      &emsp;**Github URL** - https://github.com/S560460/S560460<br>
  
 **3. Member name** – Aparna Marepally<br>

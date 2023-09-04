@@ -4,7 +4,7 @@
    ### **Areas of improvement** – algorithms and data structures, Program solving skills.
    ### **Areas of interest** – Data Engineering, Data Mining.
    ### **External experience and skills** – Time management, I had 1.6 years of experience as a system administrator at DXC Technology from where I got 
-    to learn the fundamentals of OS, and Citrix VDI administration.
+to learn the fundamentals of OS, and Citrix VDI administration.
    ### **Github URL** - https://github.com/sandhya698/paladugu
 
 •	Member name – Manoj Vamanaguntla

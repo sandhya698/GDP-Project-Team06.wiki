@@ -12,7 +12,7 @@
      &emsp;**Areas of improvement** – Enhanced Programming Skills.<br> 
      &emsp;**Areas of interest** – Creating data visualizations, Deep Data Analysis and exploration, Data analysis algorithms.<br>
      &emsp;**External experience and skills** – Worked as a DATA ANALYST for 4 years in IpowerFour Technologies. Worked on Databases, data collection, Quality testing and training new team members for effective quality work.<br>
-     &emsp;**Github URL** - https://github.com/S560460/S560460<br>
+     &emsp;**Github URL** - https://github.com/S560460<br>
  
 **3. Member name** – Aparna Marepally<br>
      &emsp;**Strengths** – Problem-Solving Skills, Databases, MNHachine Learning<br>
@@ -26,7 +26,7 @@
      &emsp;**Areas of improvement** – Public speaking and Interpersonal relations.<br>
      &emsp;**Areas of interest** – Cloud Computing and Artificial Intelligence.<br>
      &emsp;**External experience and skills** – I did not have any prior experience in the Software field but, with my curiosity I had done AWS (Amazon Web Services) and Python programming courses.<br>
-     &emsp;**Github URL** - github link https://github.com/praveennarni/praveennarni<br>
+     &emsp;**Github URL** - github link https://github.com/praveennarni<br>
 
 **5. Member name** – Pooja Sri Ramineni<br>
      &emsp;**Strengths** – SQL, python, time management<br>
@@ -41,4 +41,4 @@
      &emsp;**Areas of improvement** –Java, error detection<br>
      &emsp;**Areas of interest** – Web UI designer, web development.<br>
      &emsp;**External experience and skills** – I have done an internship prior to my masters in sales force Administration. Team participation and time management are my primary skills.<br>
-     &emsp;**Github URL** - https://github.com/S559007/S559007<br>
+     &emsp;**Github URL** - https://github.com/S559007<br>

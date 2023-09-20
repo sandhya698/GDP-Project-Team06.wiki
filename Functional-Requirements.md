@@ -1,4 +1,4 @@
-### The system SHALL:
+### The system MUST:
 
 1. Provide user registration functionality.
 2. Authenticate registered users if credentials are valid.

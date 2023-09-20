@@ -1,8 +1,8 @@
 ### The system MUST:
 
-1. Provide user registration functionality.
+1. Provide user registration.
 2. Authenticate registered users if credentials are valid.
-3. Provide the password recovery.
+3. Provide the password recovery functionality.
 4. Allow users to search for blood donors by blood type and location.
 5. Allow users to request blood donations from available donors.
 6. Send notifications to donors when a blood request matches their blood type and location.

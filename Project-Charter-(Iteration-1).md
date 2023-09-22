@@ -7,7 +7,7 @@ _Brief summary of the problem_:
 The goal of this blood management system is to serve the shortage of communication between blood donors and the needy by developing a user-friendly website that will increase interaction between administrators, patients, and blood donors.
 
 _Motivation for Solving the Problem_:
-
+_Mitigation of Blood Shortages:_ Blood shortages are a common problem for many healthcare systems. By improving blood collection, storage, and distribution processes and ensuring a reliable and sufficient blood supply at hospitals and clinics, an effective blood banking system has the ability to solve this issue.
 
 _Required Functionality_:
 

@@ -37,9 +37,8 @@ This protype develops a dashboard for donors to view their profile, appointment 
 
 _Prototype features:_
 
-1. View the user profile.
+1. View the user profile and personal information can be updated.
 2. Allow the user to schedule appointments to donate the blood and to showcase the previous donation history.
-3. User personal information can be updated.
 
 **Prototype 5: Donor Communication Prototype**
 

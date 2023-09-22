@@ -11,4 +11,4 @@ _Motivation for Solving the Problem_:
 
 _Required Functionality_:
 
-The functional requirements of the blood banking system have explained in detailed at [Functional Requirements Document] (https://github.com/sandhya698/GDP-Project-Team06/wiki/Functional-Requirements). This wiki refers to the features and functionalities that will be developed to address the identified problem and approach the client's needs.
+The functional requirements of the blood banking system have explained in detailed at [Functional Requirements Document](https://github.com/sandhya698/GDP-Project-Team06/wiki/Functional-Requirements). This wiki refers to the features and functionalities that will be developed to address the identified problem and approach the client's needs.

@@ -8,7 +8,7 @@
 6. The system MUST send notifications to donors when a blood request matches their blood type and location.
 7. The system MUST maintain database of registered users securely.
 8. The system MUST enable authorized admins to update and manage donor information.
-9. The system MUST provide an assistance platform like live chat to provide assistance to the users. 
+9. The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users. 
 10. The system MUST support multiple languages for user interaction and communication.
 11. The system MUST provide Frequently Asked Questions to clear the basic queries of the users.
 

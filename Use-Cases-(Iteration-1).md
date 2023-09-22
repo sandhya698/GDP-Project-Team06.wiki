@@ -1,5 +1,7 @@
 **Use Case 1: Donor Registration**
+
 Goal: I want to sign up as a blood donor with the Blood Banking System so that I can donate blood.
+
 Interactions: 
    * The user voluntarily submits personal data (name, contact information, age, and medical history).
    * Based on medical history, the system verifies the donor's eligibility.

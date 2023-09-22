@@ -1,4 +1,4 @@
-## Project : Blood Banking System
+## Project : Blood Bank System
 
 This document depicts about the prototypes that will be developed by the end of the semester for blood banking system.
 

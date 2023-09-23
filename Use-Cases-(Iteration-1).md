@@ -28,7 +28,7 @@ _Output:_ Confirmation of successful registration.
 
 **Use Case 3: User Login**
 
-Goal: As a registered user, I want to log in to my ESPARTA account to access my profile and use platform features.
+Goal: As a registered user, I want to log in to my blood bank system account to access my profile and use platform features.
 
 Interactions:
 

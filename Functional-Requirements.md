@@ -1,5 +1,7 @@
 ### The system MUST:
 
+#### Donor:
+
 1. The system MUST allow donors, patients to register as users.
 2. The system MUST authenticate registered users if credentials are valid.
 3. The system MUST allow users to recover their password if they have forgotten the password.

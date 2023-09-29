@@ -1,6 +1,6 @@
 ### The system MUST:
 
-1. The system MUST allow donors, patients, and administrators to register as users.
+1. The system MUST allow donors, patients to register as users.
 2. The system MUST authenticate registered users if credentials are valid.
 3. The system MUST allow users to recover their password if they have forgotten the password.
 4. The system MUST allow users to search for blood donors by their blood type and location.

@@ -22,16 +22,7 @@ _Prototype features:_
 1. admin profile creation, authentication and authorization.
 2. Storage of admin profile data.
 
-**Prototype 3: Messaging system**
-
-This protype develops a messaging system for communication between users.
-
-_Prototype features:_
-
-1. Messaging interface.
-2. Message history.
-
-**Prototype 4: User Dashboard**
+**Prototype 3: User Dashboard**
 
 This protype develops a dashboard for donors to view their profile, appointment history, and donation statistics. Include options to schedule appointments, update personal information.
 
@@ -40,7 +31,7 @@ _Prototype features:_
 1. View the user profile and personal information can be updated.
 2. Allow the user to schedule appointments to donate the blood and to showcase the previous donation history.
 
-**Prototype 5: Donor Communication Prototype**
+**Prototype 4: Donor Communication Prototype**
 
 Prototype develops a system's ability to send notifications to donors about appointments, campaigns, and urgent needs.
 

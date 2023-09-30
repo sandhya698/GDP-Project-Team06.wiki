@@ -26,17 +26,23 @@
 7. The system MUST send notifications about the status of the request.
 8. The system MUST allow scheduling the appointment for the blood donation.
 
+#### Admin:
+
+1. The system MUST authenticate admins if credentials are valid.
+2. The system MUST be enabled to admin Patient profile.
+3. The system MUST be enabled to admin Donor profile. 
+4. The system MUST enable admin to admin the donation relationship.
+5. The system MUST allow admin the interrelation with each other.
+6. The system MUST provide admin side customer support/chat functionality.
+7. The system MUST provide admin homepage functionality.
 
 ### The system SHOULD:
 
 1. The system SHOULD allow users to login with social media.
 2. The system SHOULD offer a user-friendly interface for registering and updating user information.
 3. The system SHOULD enable donors to schedule blood donation appointments.
-4. The system SHOULD provide a texting feature for donors and recipients to communicate.
-5. The system SHOULD allow users to rate and review their donation experiences.
-6. The system SHOULD offer educational resources on blood donation and its importance.
-7. The system SHOULD interact with external resources (e.g., location services for finding nearby blood banks).
-8. The system SHOULD support offline access to required blood donor information.
+4. The system SHOULD interact with external resources (e.g., location services for finding nearby blood banks).
+5. The system SHOULD support offline access to required blood donor information.
 
 ### The system MAY:
 
@@ -44,7 +50,6 @@
 2. The system MAY allow users to share their donation status on social media platforms.
 3. The system MAY include a blood donation scheduler that recommends optimal donation intervals.
 4. The system MAY implement a blood donation loyalty program for donors.
-5. The system MAY include a feature for donors to find local blood drives and events.
 
 ### The system SHALL NOT:
 

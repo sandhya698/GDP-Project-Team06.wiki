@@ -1,8 +1,6 @@
 ### The system MUST:
 
-1. The system MUST support multiple languages for user interaction and communication.
-2. The system MUST provide Frequently Asked Questions to clear the basic queries of the users.
-3. The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users. 
+1. The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users. 
 
 #### Donor:
 

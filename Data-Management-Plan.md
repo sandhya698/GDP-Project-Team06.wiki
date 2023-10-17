@@ -1,4 +1,4 @@
-**Data Management Plan**
+Management Plan**
 
 **Donor Information:**
 Donor ID
@@ -34,6 +34,7 @@ Blood Bag ID
 Doctor's Notes
 
 **2. **Entity-Relationship (ER) Diagram:****
+
 
 Donor (1) --- (1..n) Blood Donation
 Recipient (1) --- (1..n) Transfusion

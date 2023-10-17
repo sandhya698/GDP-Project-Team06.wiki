@@ -1,4 +1,4 @@
-Management Plan**
+![](https://lucid.app/publicSegments/view/86de381a-bb9e-47b4-a2c0-60439290425b/image.jpeg)Management Plan**
 
 **Donor Information:**
 Donor ID

@@ -1,4 +1,4 @@
-![](https://lucid.app/publicSegments/view/86de381a-bb9e-47b4-a2c0-60439290425b/image.jpeg)Management Plan**
+Management Plan**
 
 **Donor Information:**
 Donor ID
@@ -34,7 +34,7 @@ Blood Bag ID
 Doctor's Notes
 
 **2. **Entity-Relationship (ER) Diagram:****
-
+![](https://lucid.app/publicSegments/view/86de381a-bb9e-47b4-a2c0-60439290425b/image.jpeg)
 
 Donor (1) --- (1..n) Blood Donation
 Recipient (1) --- (1..n) Transfusion

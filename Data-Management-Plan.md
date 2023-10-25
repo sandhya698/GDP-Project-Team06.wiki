@@ -14,6 +14,7 @@ Password Hash
 Email
 Notifications
 FAQs
+
 **Patient:**
 
 Patient ID (Primary Key)
@@ -29,6 +30,7 @@ FAQs
 Live Chat
 Request History
 Gift Option
+
 **Admin:**
 
 Admin ID (Primary Key)
@@ -36,6 +38,7 @@ Username
 Password Hash
 Email
 Admin Homepage
+
 **Blood Bank:**
 
 Blood Bank ID (Primary Key)
@@ -46,6 +49,7 @@ Blood Bank Donors' Names
 Blood Bank Notifications
 FAQs
 Customer Support/Chat Functionality
+
 **Request:**
 
 Request ID (Primary Key)

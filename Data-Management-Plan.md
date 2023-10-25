@@ -63,7 +63,7 @@ Gift Option
 
 **Initial Data Security and Access Restriction:**
 
-**User Authentication **:Secure user data (Donor, Patient, Admin) with username and password hashing for login. Implement password retrieval/reset procedures securely.
+**User Authentication :**Secure user data (Donor, Patient, Admin) with username and password hashing for login. Implement password retrieval/reset procedures securely.
 
 **Role-Based Access Control:** Implement role-based access control to ensure that only authorized users can access specific functionalities and data. For example, only an admin should have access to admin-related features.
 

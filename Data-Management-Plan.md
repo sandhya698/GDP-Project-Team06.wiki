@@ -1,6 +1,6 @@
-Management Plan**
+**Management Plan**
 
-**Donor**:
+**Donor:**
 
 Donor ID (Primary Key)
 Donor Name
@@ -63,7 +63,7 @@ Gift Option
 
 **Initial Data Security and Access Restriction:**
 
-**User Authentication :**Secure user data (Donor, Patient, Admin) with username and password hashing for login. Implement password retrieval/reset procedures securely.
+**User Authentication:** Secure user data (Donor, Patient, Admin) with username and password hashing for login. Implement password retrieval/reset procedures securely.
 
 **Role-Based Access Control:** Implement role-based access control to ensure that only authorized users can access specific functionalities and data. For example, only an admin should have access to admin-related features.
 
@@ -75,17 +75,17 @@ Gift Option
 
 **Functional Requirements to Data Storage:**
 
-**Login: **User credentials (username and password) and roles are stored in the database for authentication.
+**Login:** User credentials (username and password) and roles are stored in the database for authentication.
 
 **Profile Management:** User profiles with personal information, contact details, and other related data are stored.
 
-**Request Management: **Request information, including donor, patient, status, scheduling, and gift option, is stored.
+**Request Management:** Request information, including donor, patient, status, scheduling, and gift option, is stored.
 
-**Notification: **User notifications are stored and associated with their respective accounts.
+**Notification:** User notifications are stored and associated with their respective accounts.
 
-**FAQ: **Frequently asked questions can be stored in a database, and user-submitted questions and answers can also be stored for future reference.
+**FAQ:** Frequently asked questions can be stored in a database, and user-submitted questions and answers can also be stored for future reference.
 
-**Live Chat: **Chat messages, chat history, and user interactions in the live chat feature are stored for reference and monitoring.
+**Live Chat:** Chat messages, chat history, and user interactions in the live chat feature are stored for reference and monitoring.
 
 **Search and View Donors:** Blood donor information is stored, and patients can search and view donor profiles.
 
@@ -93,11 +93,11 @@ Gift Option
 
 **Scheduling:** Information about scheduled donations, including time and transportation details, is stored.
 
-**Gift Option: **Details of any gifts associated with donation requests are stored.
+**Gift Option:** Details of any gifts associated with donation requests are stored.
 
 **Admin Features:** Admin login information, admin-specific data, and support/chat functionality data are stored.
 
-**Blood Bank: **Blood bank information, including name, address, contact number, and associated donors, is stored.
+**Blood Bank:** Blood bank information, including name, address, contact number, and associated donors, is stored.
 
 **Admin the Donation Relationship:** Admins can manage the relationship between donors, patients, and blood banks through the database.
 

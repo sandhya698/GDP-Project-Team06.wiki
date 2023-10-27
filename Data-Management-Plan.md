@@ -1,4 +1,3 @@
-![](https://lucid.app/publicSegments/view/c23fa9c5-7df5-4ce3-9d47-dfd2bec4b57d/image.jpeg)
 
 **Management Plan**
 
@@ -62,6 +61,7 @@ Scheduling Information (Time, Transportation)
 Gift Option
 
 
+![](https://lucid.app/publicSegments/view/c23fa9c5-7df5-4ce3-9d47-dfd2bec4b57d/image.jpeg)
 
 **Initial Data Security and Access Restriction:**
 

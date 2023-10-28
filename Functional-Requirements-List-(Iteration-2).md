@@ -1,56 +1,43 @@
+**# Functional Requirements**
 
-### Functional Requirements
-
-**The system SHALL:**
-
-1. **User Authentication**
-   - The system MUST authenticate administrators, staff, and donors.
-   - The system MUST NOT store user passwords in plain text.
-   - The system MUST implement role-based access control, with distinct roles for administrators, staff, and donors.
-
-2. **Donor Registration and Profile**
-   - The system MUST allow donors to register by providing personal information, including name, contact details, and blood type.
-   - The system MUST validate and store donor information securely.
-   - The system MUST provide a unique donor ID for each registered donor.
-   - The system SHOULD allow donors to update their profile information.
-
-3. **Inventory Management**
-   - The system MUST maintain an inventory of available blood units, categorized by blood type and quantity.
-   - The system MUST update the inventory in real-time as blood units are donated and used.
-   - The system MUST generate alerts or notifications when the inventory falls below a predefined threshold.
-
-4. **Donation Booking**
-   - The system MUST allow donors to book appointments for blood donations.
-   - The system MUST provide a calendar or scheduling system to manage donation appointments.
-   - The system SHOULD send appointment reminders to donors.
-
-5. **Donation Records**
-   - The system MUST record details of each blood donation, including donor information, date, time, and blood type.
-   - The system MUST maintain a history of all donations made by a donor.
-
-6. **Blood Request Management**
-   - The system MUST allow medical professionals to request blood units.
-   - The system MUST verify the request and match it with the available blood inventory.
-   - The system SHOULD prioritize and schedule requests based on urgency.
-
-**The system SHOULD:**
-
-1. **Donor Notification**
-   - The system SHOULD send notifications to donors when their donated blood is used to save a life.
-   
-2. **Reporting and Analytics**
-   - The system SHOULD provide reporting and analytics features for tracking donor participation, inventory levels, and donation trends.
-   - The system MAY generate reports in various formats, such as PDF or Excel.
-
-3. **Search and Filter**
-   - The system SHOULD allow users to search and filter the donor database and inventory by various criteria, including blood type and location.
-
-4. **User Communication**
-    - The system SHOULD allow communication between donors, staff, and administrators through a messaging system.
-
-**The system MAY:**
-
-1. **Donor Rewards**
-    - The system MAY implement a rewards system to encourage and acknowledge regular donors.
+**The system MUST:**
+    1.The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users
+    2.The system MUST make FAQs to the users.
+**DONOR:**
+    1.The system MUST allow donor to register as users.
+    2.The system MUST authorize registered Donors if credentials are valid.
+    3.The system MUST allow users to recover their password if they have forgotten.
+    4.The system MUST maintain database of registered users securely.
+    5.The system MUST allow donors to manage their profile.
+    6.The system MUST allow the donors to manage their blood donation requests.
+PATIENT:
+1.	The system MUST allow patient to register as users.
+2.	The system MUST authorize registered Donors if credentials are valid.
+3.	The system MUST allow users to recover their password if they have forgotten.
+4.	The system MUST allow users to search for blood donors by their blood type and location.
+5.	The system MUST show matches of donors.
+6.	The system MUST allow users to request blood donation.
+7.	The system MUST allow users to Accept/deny response from the donor.
+8.	The system MUST send notifications about the status of the request.
+9.	The system MUST allow scheduling the appointment for the blood donation.
+ADMIN:
+1.	The system MUST authorize admins if credentials are valid.
+2.	The system MUST allow admin to administrate the user profiles.
+3.	The system MUST enable admin to administrate the donation relationship.
+4.	The system MUST provide admin side customer support/chat functionality.
+5.	The system MUST provide admin homepage functionality.
+The system SHOULD:
+1.	The system SHOULD allow users to search and filter for the donors and inventory by blood type and location.
+2.	The system SHOULD offer a user-friendly interface for registering and updating user information.
+3.	The system SHOULD enable donors to schedule blood donation appointments.
+The system MAY:
+1.	The system MAY offer a blood donation tracking feature with details on the journey of donated blood.
+2.	The system MAY allow users to share their donation status on social media platforms.
+3.	The system MAY include a blood donation scheduler that recommends optimal donation intervals.
+4.	The system MAY implement a blood donation loyalty program for donors.
+The system SHALL NOT: 	
+1.	The system SHALL NOT share user personal information with third parties without user consent.
+2.	The system SHALL NOT display donor information and records to unauthorized users.
+3.	The system SHALL NOT store sensitive medical information beyond basic requirements.
 
 

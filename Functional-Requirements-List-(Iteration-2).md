@@ -3,6 +3,7 @@
 **The system MUST:**
     1.The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users
     2.The system MUST make FAQs to the users.
+
 **DONOR:**
     1.The system MUST allow donor to register as users.
     2.The system MUST authorize registered Donors if credentials are valid.

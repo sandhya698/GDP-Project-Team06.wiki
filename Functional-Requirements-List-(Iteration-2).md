@@ -1,7 +1,7 @@
 **# Functional Requirements**
 
-**The system MUST:** <br>
-1.The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users
+**The system MUST:** 
+1.The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users.
 2.The system MUST make FAQs to the users.
 
 **DONOR:**

@@ -1,10 +1,10 @@
 **# Functional Requirements**
 
-**The system MUST:** 
-1.The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users.
-2.The system MUST make FAQs to the users.
+**The system MUST:** <br>
+1.The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users.<br>
+2.The system MUST make FAQs to the users.<br>
 
-**DONOR:**
+**DONOR:**<br>
     1.The system MUST allow donor to register as users.
     2.The system MUST authorize registered Donors if credentials are valid.
     3.The system MUST allow users to recover their password if they have forgotten.

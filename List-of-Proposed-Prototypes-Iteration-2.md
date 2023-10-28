@@ -19,7 +19,8 @@
 •Patient registration form with fields for personal information.<br>
 •Login form for existing patients.<br>
 •"Forgot Password" link for password recovery.<br>
-Patient Dashboard:<br>
+
+**Patient Dashboard:**<br>
 •Profile management section where patients can update their information.<br>
 •Search for blood donors by blood type and location.<br>
 •Display matching donors with details.<br>

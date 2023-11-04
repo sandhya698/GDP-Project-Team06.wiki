@@ -53,13 +53,13 @@
 **Donor and Patient Data:**<br>
 * These organizations keep track of donors' and patients' personal information as well as their medical histories. <br>
 * They meet the criterion of tracking people' health and blood type data.<br>
-**Admin:**<br>
-* Admin data stores information about system administrators who manage the program. <br>
+&ensp; **Admin:**<br>
+*Admin data stores information about system administrators who manage the program. <br>
 * It is related to the functional requirement of user management and system administration.<br>
-**Blood Bank:**<br>
+&ensp; **Blood Bank:**<br>
 * The Blood Bank entity keeps track of blood inventory and its location. <br>
 * This satisfies the criterion for controlling blood supply and assuring its availability.<br>
-**Request:** <br>
+&ensp; **Request:** <br>
 * The Request entity is used to manage blood requests from patients and donors.<br>
 * It is related to the functional requirement of blood request management and tracking.<br>
 

@@ -1,38 +1,38 @@
 
 **Donor:**
-DonorID (unique identifier)<br>
-Name<br>
-Contact Information<br>
-Blood Type<br>
-Donation History<br>
-Health Records<br>
+* DonorID (unique identifier)<br>
+* Name<br>
+* Contact Information<br>
+* Blood Type<br>
+* Donation History<br>
+* Health Records<br>
 
 **Patient:**
-PatientID (unique identifier)<br>
-Name<br>
-Contact Information<br>
-Medical History<br>
-Blood Type<br>
+* PatientID (unique identifier)<br>
+* Name<br>
+* Contact Information<br>
+* Medical History<br>
+* Blood Type<br>
 
 **Admin:**
-AdminID (unique identifier)<br>
-Name<br>
-Contact Information<br>
-Role/Permissions<br>
+* AdminID (unique identifier)<br>
+* Name<br>
+* Contact Information<br>
+* Role/Permissions<br>
 
 **Blood Bank:**
-BloodBankID (unique identifier)<br>
-Name<br>
-Location<br>
-Blood Inventory<br>
+* BloodBankID (unique identifier)<br>
+* Name<br>
+* Location<br>
+* Blood Inventory<br>
 
 **Request:**
-RequestID (unique identifier)<br>
-Requester (either Donor or Patient)<br>
-Blood Type<br>
-Requested Quantity<br>
-Date and Time<br>
-Status (e.g., pending, fulfilled)<br>
+* RequestID (unique identifier)<br>
+* Requester (either Donor or Patient)<br>
+* Blood Type<br>
+* Requested Quantity<br>
+* Date and Time<br>
+* Status (e.g., pending, fulfilled)<br>
 
 **ER Diagram:**<br>
 ![](https://lucid.app/publicSegments/view/780f68c1-5c00-4c9a-b53c-04524d69b21f/image.png)

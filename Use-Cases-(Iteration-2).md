@@ -2,7 +2,7 @@
 
 ### Use Cases (Iteration 2)
 
-*** 1. User Registration (Donor & Patient):***
+** 1. User Registration (Donor & Patient):**
 
 &emsp;  * Goal: Users want to register as users in the system.<br>
 &emsp; * User inputs: Personal information, contact details, username, password.<br>

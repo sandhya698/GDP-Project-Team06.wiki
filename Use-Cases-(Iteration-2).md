@@ -4,12 +4,12 @@ Use Cases (Iteration 2)
 
 1. User Registration (Donor & Patient):
 
-> Goal: Users want to register as users in the system.
-> User inputs: Personal information, contact details, username, password.
-> System actions: Validates input, stores user information in the database.
-> Expected output: Confirmation of successful registration.
+  * Goal: Users want to register as users in the system.
+  * User inputs: Personal information, contact details, username, password.
+  * System actions: Validates input, stores user information in the database.
+  * Expected output: Confirmation of successful registration.
 
-2.	User Authentication (Donor & Patient):
+2. User Authentication (Donor & Patient):
 
 a.	Goal: Users want to log in to their accounts.
 b.	User inputs: Username and password.

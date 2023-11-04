@@ -1,4 +1,4 @@
-[Project: Blood Bank System](https://github.com/sandhya698/GDP-Project-Team06/wiki/Use-Cases-(Iteration-1)#project-blood-bank-system)
+### Project: Blood Bank System
 
 ## Use Cases (Iteration 2)
 

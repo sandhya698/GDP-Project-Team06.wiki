@@ -1,6 +1,8 @@
 
 **Donor:**
-DonorID (unique identifier)
+
+**DonorID (unique identifier)**
+
 Name
 Contact Information
 Blood Type

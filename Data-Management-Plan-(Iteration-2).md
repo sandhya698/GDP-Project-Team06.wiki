@@ -1,7 +1,6 @@
 
 **Donor:**
-
-**DonorID (unique identifier)**<br>
+DonorID (unique identifier)<br>
 Name<br>
 Contact Information<br>
 Blood Type<br>
@@ -9,33 +8,33 @@ Donation History<br>
 Health Records<br>
 
 **Patient:**
-**PatientID (unique identifier)**<br>
+PatientID (unique identifier)<br>
 Name<br>
 Contact Information<br>
 Medical History<br>
 Blood Type<br>
 
 **Admin:**
-**AdminID (unique identifier)**<br>
+AdminID (unique identifier)<br>
 Name<br>
 Contact Information<br>
 Role/Permissions<br>
 
 **Blood Bank:**
-**BloodBankID (unique identifier)**<br>
+BloodBankID (unique identifier)<br>
 Name<br>
 Location<br>
 Blood Inventory<br>
 
 **Request:**
-**RequestID (unique identifier)**<br>
+RequestID (unique identifier)<br>
 Requester (either Donor or Patient)<br>
 Blood Type<br>
 Requested Quantity<br>
 Date and Time<br>
 Status (e.g., pending, fulfilled)<br>
 
-ER Diagram:
+**ER Diagram:**<br>
 ![](https://lucid.app/publicSegments/view/780f68c1-5c00-4c9a-b53c-04524d69b21f/image.png)
 
 **Initial Data Security Measures:**<br>
@@ -57,7 +56,7 @@ They meet the criterion of tracking people' health and blood type data.<br>
 **Admin:**<br>
 Admin data stores information about system administrators who manage the program. <br>
 It is related to the functional requirement of user management and system administration.<br>
-**Blood Bank: **<br>
+**Blood Bank:**<br>
 The Blood Bank entity keeps track of blood inventory and its location. <br>
 This satisfies the criterion for controlling blood supply and assuring its availability.<br>
 **Request:** <br>

@@ -1,6 +1,6 @@
 [Project: Blood Bank System](https://github.com/sandhya698/GDP-Project-Team06/wiki/Use-Cases-(Iteration-1)#project-blood-bank-system)
 
-## Use Cases (Iteration 2)# ### ## Use Cases (Iteration 2)
+## Use Cases (Iteration 2)
 
 ### 1. User Registration (Donor & Patient):
 

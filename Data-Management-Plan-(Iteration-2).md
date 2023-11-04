@@ -35,7 +35,7 @@ Date and Time
 Status (e.g., pending, fulfilled)
 
 ER Diagram:
-[https://lucid.app/publicSegments/view/780f68c1-5c00-4c9a-b53c-04524d69b21f/image.png]
+![](https://lucid.app/publicSegments/view/780f68c1-5c00-4c9a-b53c-04524d69b21f/image.png)
 
 **Initial Data Security Measures:**
 

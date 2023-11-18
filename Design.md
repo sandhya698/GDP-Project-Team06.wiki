@@ -1,4 +1,4 @@
-**Use cases** - 
+**Use cases** 
 
 _Use-cases-(Iteration-1)_ - https://github.com/sandhya698/GDP-Project-Team06/wiki/Use-Cases-(Iteration-1)<br>
 _Use-Cases-(Iteration-2)_ - https://github.com/sandhya698/GDP-Project-Team06/wiki/Use-Cases-(Iteration-2)<br>

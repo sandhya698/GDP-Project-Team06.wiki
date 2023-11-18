@@ -1,6 +1,6 @@
 
-* We have created the static User interface for the project which is responsible for register and login.<br>
-* A home page has been created for the site to navigate the user to the next page.
+* We have created the static User interface for the application which is responsible for register and login.<br>
+* A home page has been created for the site to navigate the user to the next pages.
 
 **We are instructed to do the following.**
 

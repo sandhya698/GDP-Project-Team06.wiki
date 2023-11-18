@@ -7,3 +7,4 @@
 * Researching on the project.
 * Client suggested to start the implementation of actual project.
 * Client suggested us to develop the architecture for the database.
+* To be specific about the functionality that needs to be implemented. 

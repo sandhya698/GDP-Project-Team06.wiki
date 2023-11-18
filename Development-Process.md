@@ -1,1 +1,4 @@
-Blood bank system
+The application initiated with listing prototypes. This prototype, built by several references of existing solutions, to find an intended solution. After several follow ups and gatherings, a decision was made to expose the client a glimpse of how the final product might function. Immediate to the positive response from the client, the project transitioned into implementation stage. It pushed us to start with a static implementation of the User interface. 
+
+A blood bank system application is under implementation to provide a platform for the users to donate or request blood for the medical emergencies.
+This plan made sure us to progress on the application to meet all of the client's requirements and expectations by outlining all of its complex features and operations. The architectural design was intended to act as a road map assisting the team in putting the plan into action.

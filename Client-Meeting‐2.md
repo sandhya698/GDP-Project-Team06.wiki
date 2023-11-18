@@ -1,4 +1,4 @@
-* We have implemented the functionality of the login and register.
+* We have implemented the functionality of the user login and register for application.
 * Database implementation is done to store the user credentials.
 * Discussed about the data management plan to manage the application.
 

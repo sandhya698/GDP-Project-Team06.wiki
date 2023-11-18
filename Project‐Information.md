@@ -1,9 +1,4 @@
-You can view the below Contents:
+**Project Charter** - https://github.com/sandhya698/GDP-Project-Team06/wiki/Project-Charter-(Iteration-1)<br><br>
 
-Click here! for Project Charter
+**About the Developers** - https://github.com/sandhya698/GDP-Project-Team06/wiki/About-the-Developers<br><br>
 
-https://github.com/sandhya698/GDP-Project-Team06/wiki/Project-Charter-(Iteration-1)
-
-Click Here! for About the Developers
-
-https://github.com/sandhya698/GDP-Project-Team06/wiki/About-the-Developers

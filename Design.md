@@ -1,29 +1,26 @@
-You can view the below Contents:
+**Use cases** - 
 
-Click Here! for Use cases
+***Use-cases-(Iteration-1)*** - https://github.com/sandhya698/GDP-Project-Team06/wiki/Use-Cases-(Iteration-1)
+***Use-Cases-(Iteration-2)*** - https://github.com/sandhya698/GDP-Project-Team06/wiki/Use-Cases-(Iteration-2)
 
-https://github.com/sandhya698/GDP-Project-Team06/wiki/Use-Cases-(Iteration-1)
+***Functional Requirements List** 
 
-https://github.com/sandhya698/GDP-Project-Team06/wiki/Use-Cases-(Iteration-2)
+***Functional-Requirements*** - https://github.com/sandhya698/GDP-Project-Team06/wiki/Functional-Requirements
 
-Click here! for Functional Requirements List
+***Functional-Requirements-List-(Iteration-2)*** - https://github.com/sandhya698/GDP-Project-Team06/wiki/Functional-Requirements-List-(Iteration-2)
 
-https://github.com/sandhya698/GDP-Project-Team06/wiki/Functional-Requirements
+**Non-functional Requirements List**
 
-https://github.com/sandhya698/GDP-Project-Team06/wiki/Functional-Requirements-List-(Iteration-2)
+***functional-Requirements-List-(Iteration-1)*** - https://github.com/sandhya698/GDP-Project-Team06/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1)
 
-Click here! for Non-functional Requirements List
+**Data Management Plan**
 
-https://github.com/sandhya698/GDP-Project-Team06/wiki/Non%E2%80%90functional-Requirements-List-(Iteration-1)
+***Data-Management-Plan*** - https://github.com/sandhya698/GDP-Project-Team06/wiki/Data-Management-Plan
 
-Click here! for Data Management Plan
+***Data-Management-Plan-(Iteration-2)***- https://github.com/sandhya698/GDP-Project-Team06/wiki/Data-Management-Plan-(Iteration-2)
 
-https://github.com/sandhya698/GDP-Project-Team06/wiki/Data-Management-Plan
+**List of Proposed Prototypes**
 
-https://github.com/sandhya698/GDP-Project-Team06/wiki/Data-Management-Plan-(Iteration-2)
+***List-of-Proposed-Prototypes*** - https://github.com/sandhya698/GDP-Project-Team06/wiki/List-of-Proposed-Prototypes
 
-Click here! for List of Proposed Prototypes
-
-https://github.com/sandhya698/GDP-Project-Team06/wiki/List-of-Proposed-Prototypes
-
-https://github.com/sandhya698/GDP-Project-Team06/wiki/List-of-Proposed-Prototypes-Iteration-2
+***List-of-Proposed-Prototypes-Iteration-2***https://github.com/sandhya698/GDP-Project-Team06/wiki/List-of-Proposed-Prototypes-Iteration-2

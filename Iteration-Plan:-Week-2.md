@@ -6,5 +6,13 @@ Tasks to accomplish in the next iteration.
 
 Team Member | Task | Demonstration 
 --- | --- | --- 
-Sandhya Paladugu | create user status functionality :<br> Complete user Admin Controller <br> Complete the user model | Successful creation of userAdminController for user status.<br>provide the required Documents in userModel
 Manoj Vamanaguntla | Complete the routes for user status | Successful creation of the router |
+Chandra Venkata Vijaya Gopal Raju Kalidindi | get donors list |
+Aparna Marepally | get patients list |
+Praveen Babu Narni | donor list request from client |
+Pooja Sri Ramineni | Introduce reactbootstrapnexttable to display donors |
+Sandhya Paladugu | create user status functionality :<br> Complete user Admin Controller <br> Complete the user model | Successful creation of userAdminController for user status. <br> Provide the required Documents in userModel
+
+
+
+

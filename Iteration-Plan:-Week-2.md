@@ -1,3 +1,5 @@
+Tasks to accomplish in the next iteration. 
+
 * User status functionality should be added.
 
 * Routes to get the list of donors and client.

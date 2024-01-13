@@ -1,4 +1,4 @@
-Tasks to accomplish in the next iteration. 
+Tasks to accomplish in the next iteration:
 
 * User status functionality should be added.
 

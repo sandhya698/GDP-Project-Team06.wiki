@@ -4,4 +4,5 @@
 
 Team Member | Task | Demonstration 
 --- | --- | --- 
-Sandhya Paladugu | create user status functionality :<br> * Complete user Admin Controller <br> * Complete the user model | Demo 1 
+Sandhya Paladugu | create user status functionality :<br> Complete user Admin Controller <br> Complete the user model | 
+Manoj Vamanaguntla | Complete the routes for user status | Successful creation of the router |

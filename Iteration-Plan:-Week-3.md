@@ -42,5 +42,13 @@ Manoj - <br>
 * Remove navigate as dependency for useEffect hook.
 * Simplifying routers.
 
+Verification - <br>
+* Verify removal of unnecessary elements on the Donor page and headers for both Donor and Patient sections.
+* Moving the toast options to utilities.
+* Addition of a disease datapoint to both donations and requests at headers.
+* Registration date is formatted correctly as per the specified format in the database.
+* Actions column being displayed for donations and request.
+* Proper implementation of status handling for both donations and requests.
+
 
 

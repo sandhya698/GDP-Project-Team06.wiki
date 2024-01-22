@@ -20,12 +20,27 @@ Aparna - <br>
 * Cleaning up the unrequired parts from Donor page, Donor and patient headers.
 * Moving toast options to utility.
 * Adding disease datapoint to donations and requests.
+* Formatting the registration date.
 
 Sandhya - <br>
+* Creating actions column for donations and requests.
+* Stats handling for donations and requests.
+
 Pooja Sri - <br>
+* Handling error on no record found for admin controller.
+* Altering table width and overflow.
+
 Gopal Raju - <br>
+* Handling pending status donor and patient.
+* Handling pending status donation and requests.
+
 Praveen Babu - <br>
+* Stock management with database.
+* Creating basic inventory page.
+
 Manoj - <br>
+* Remove navigate as dependency for useEffect hook.
+* Simplifying routers.
 
 
 

@@ -5,6 +5,11 @@
 * status handling for donations
 * handling pending status foir donor, patient
 
+**Why did they not get completed?**
+
+* Due to few previous dependencies
+* More focused on completion primary tasks of the application
+
 
 **Which tasks from the previous iteration plan will you move to this current plan?**
 * handling registered dates

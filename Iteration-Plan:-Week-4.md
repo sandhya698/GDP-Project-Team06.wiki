@@ -43,6 +43,7 @@ Praveen Babu Narni -
 * stock management with database
 
 **A concrete plan for demonstrating that every task has been completed.**
+
 **Demonstration Plan**:
 * Showcase the registration procedure for donors, patients, and donations, with a focus on recording registration dates.
 * Display registered dates via the application interface or API endpoints.

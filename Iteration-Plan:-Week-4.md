@@ -1,4 +1,4 @@
-What tasks from the previous iteration plan did not get completed?  Why did they not get completed?
+**What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**
 * handling registered dates
 * change in wording
 * error handling on no record found for admin controller
@@ -6,12 +6,12 @@ What tasks from the previous iteration plan did not get completed?  Why did they
 * handling pending status foir donor, patient
 
 
-Which tasks from the previous iteration plan will you move to this current plan?
+**Which tasks from the previous iteration plan will you move to this current plan?**
 * handling registered dates
 * status handling for donations
 * handling pending status foir donor, patient
 
-An assignment of tasks to each group member
+**An assignment of tasks to each group member**
 
 Aparna Marepally -
 
@@ -42,4 +42,13 @@ Praveen Babu Narni -
 * Inventory page created with basic form
 * stock management with database
 
-A concrete plan for demonstrating that every task has been completed.
+**A concrete plan for demonstrating that every task has been completed.**
+**Demonstration Plan**:
+* Showcase the registration procedure for donors, patients, and donations, with a focus on recording registration dates.
+* Display registered dates via the application interface or API endpoints.
+* Validate your data to ensure its integrity and accuracy.
+* Extend the status handling mechanism to include pending status for donors and patients, if not already implemented
+* Update the database schema to include a status field for donations.
+
+
+

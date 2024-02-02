@@ -52,7 +52,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * Streamlined and optimized logic within the UserAdminController to enhance system efficiency and maintainability.
 *  Implemented strategies to manage table width and overflow effectively, ensuring proper display and user experience.
 
-Praveen Babu Narni -
+Manoj Vamanguntla -
 
 * handling pending status foir donor, patient
 * handling pending status foir donation, requests
@@ -60,7 +60,7 @@ Praveen Babu Narni -
 **Verification:**
 *  Successfully managed pending status for donors, patients, donations, and requests, ensuring proper tracking and processing of pending items.
 
- Manoj Vamanguntla -
+ Praveen Babu Narni -
 * Inventory page created with basic form
 * stock management with database
 

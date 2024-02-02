@@ -13,7 +13,14 @@ Due to few previous dependencies
 
 Aparna Marepally -
 
+* removed naviagte as dependency for useEffect hook
+* router simplification
+* response and state handling of from
 
+**Verification:**
+
+* Successfully simplified the router setup within the blood bank system, reducing complexity and improving maintainability.
+*  Successfully refactored the useEffect hook to remove dependencies on the Navigate component. 
 Sandhya Paladugu -
 
 

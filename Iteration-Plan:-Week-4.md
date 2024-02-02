@@ -59,7 +59,6 @@ Praveen Babu Narni -
 
 **Verification:**
 *  Successfully managed pending status for donors, patients, donations, and requests, ensuring proper tracking and processing of pending items.
-* 
 
  Manoj Vamanguntla -
 * Inventory page created with basic form

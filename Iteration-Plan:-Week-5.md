@@ -4,8 +4,8 @@
 
 **Why did they not get completed?**
 
-More focused on completion primary tasks of the application
-Due to few previous dependencies
+* More focused on completion primary tasks of the application
+* Due to few previous dependencies
 
 **Which tasks from the previous iteration plan will you move to this current plan?**
 

@@ -6,6 +6,7 @@
 
 More focused on completion primary tasks of the application
 Due to few previous dependencies
+
 **Which tasks from the previous iteration plan will you move to this current plan?**
 
 
@@ -21,6 +22,7 @@ Aparna Marepally -
 
 * Successfully simplified the router setup within the blood bank system, reducing complexity and improving maintainability.
 *  Successfully refactored the useEffect hook to remove dependencies on the Navigate component. 
+
 Sandhya Paladugu -
 
 

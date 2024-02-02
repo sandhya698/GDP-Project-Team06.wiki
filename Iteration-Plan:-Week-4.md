@@ -32,6 +32,8 @@ Sandhya Paladugu -
 * change in wording
 * status handling for donations
 
+**Verification:**
+
 Pooja Sri Ramineni -
 
 * status handling for requests
@@ -77,6 +79,7 @@ Praveen Babu Narni -
 * Update the database schema to include a status field for donations.
 
 **Verification**:
+
 Overall, the verification for the above tasks demonstrates successful implementation and functionality within the blood bank system, enhancing its efficiency, usability, and reliability.
 
 

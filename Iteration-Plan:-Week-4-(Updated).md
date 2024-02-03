@@ -3,7 +3,7 @@
 * response and state handling of from
 * error handling on no record found for admin controller
 * status handling for donations
-* handling pending status foir donor, patient
+* handling pending status for donor, patient
 
 **Why did they not get completed?**
 
@@ -14,7 +14,7 @@
 **Which tasks from the previous iteration plan will you move to this current plan?**
 * handling registered dates
 * status handling for donations
-* handling pending status foir donor, patient
+* handling pending status for donor, patient
 
 **An assignment of tasks to each group member**
 
@@ -56,8 +56,8 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
 Manoj Vamanguntla -
 
-* handling pending status foir donor, patient
-* handling pending status foir donation, requests
+* handling pending status for donor, patient
+* handling pending status for donation, requests
 
 **Verification:**
 *  Successfully managed pending status for donors, patients, donations, and requests, ensuring proper tracking and processing of pending items.

@@ -1,6 +1,11 @@
 **What tasks from the previous iteration plan did not get completed? Why did they not get completed?**
-* removed naviagte as dependency for useEffect hook
+* removed navigate as dependency for useEffect hook
 * router simplification
+
+
+
+
+
 
 **Why did they not get completed?**
 

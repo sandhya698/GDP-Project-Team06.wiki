@@ -1,6 +1,6 @@
 **What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**
 * handling registered dates
-* change in wording
+* response and state handling of from
 * error handling on no record found for admin controller
 * status handling for donations
 * handling pending status foir donor, patient

@@ -23,52 +23,29 @@ Aparna Marepally -
 * handling registered dates
 * actions column creted for donations and requests
 
-**Verification:**
-* Ensured proper management and administration of registration dates within the blood bank system.
-* Successfully implemented an actions column for donations and requests, enhancing user interaction and functionality.
-
 Sandhya Paladugu -
 
 * response and state handling of from
 * status handling for donations
-
-**Verification:**
-* Acknowledge donation request promptly. Provide clear error messages for issues.
-* Manage states: Pending, In Progress, Completed, Cancelled. Track transitions based on events. Real-time updates for donors and administrators.
 
 Pooja Sri Ramineni -
 
 * status handling for requests
 * error handling on no record found for admin controller
 
-**Verification:**
-* Implemented effective status handling mechanisms for requests within the blood bank system, ensuring clarity and transparency in request processing.
-* Implemented robust error handling procedures to address situations where no records are found in the Admin Controller, ensuring smooth system operation.
-
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
 * logic made shorted in userAdminController
 * handling table width and overflow
-
-**Verification:**
-* Streamlined and optimized logic within the UserAdminController to enhance system efficiency and maintainability.
-*  Implemented strategies to manage table width and overflow effectively, ensuring proper display and user experience.
 
 Manoj Vamanguntla -
 
 * handling pending status foir donor, patient
 * handling pending status foir donation, requests
 
-**Verification:**
-*  Successfully managed pending status for donors, patients, donations, and requests, ensuring proper tracking and processing of pending items.
-
  Praveen Babu Narni -
 * Inventory page created with basic form
-* stock management with database
-
-**Verification:**
-* Developed an inventory page with a basic form, providing a user-friendly interface for inventory management within the blood bank system.
-* Implemented stock management functionalities integrated with the database, ensuring accurate tracking and management of blood stock levels.
+* stock management with database.
 
 **A concrete plan for demonstrating that every task has been completed.**
 

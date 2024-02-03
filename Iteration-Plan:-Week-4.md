@@ -29,10 +29,12 @@ Aparna Marepally -
 
 Sandhya Paladugu -
 
-* change in wording
+* response and state handling of from
 * status handling for donations
 
 **Verification:**
+* Acknowledge donation request promptly. Provide clear error messages for issues.
+* Manage states: Pending, In Progress, Completed, Cancelled. Track transitions based on events. Real-time updates for donors and administrators.
 
 Pooja Sri Ramineni -
 

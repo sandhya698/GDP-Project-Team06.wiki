@@ -6,7 +6,7 @@
 
 **DONOR:**<br>
 1.The system MUST allow donor to register as users.<br>
-2.The system MUST authorize registered Donors if credentials are valid.<br>
+2.The system MUST authorize and allow to login for registered Donors if credentials are valid.<br>
 3.The system MUST allow users to recover their password if they have forgotten.<br>
 4.The system MUST maintain database of registered users securely.<br>
 5.The system MUST allow donors to manage their profile.<br>
@@ -14,7 +14,7 @@
 
 **PATIENT:**<br>
 1.The system MUST allow patient to register as users.<br>
-2.The system MUST authorize registered Donors if credentials are valid.<br>
+2.The system MUST authorize and allow to login for registered Donors if credentials are valid.<br>
 3.The system MUST allow users to recover their password if they have forgotten.<br>
 4.The system MUST allow users to search for blood donors by their blood type and location.<br>
 5.The system MUST show matches of donors.<br>

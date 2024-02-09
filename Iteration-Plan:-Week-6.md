@@ -15,18 +15,16 @@ Aparna Marepally -
 * some fixes
 * Dashboard manager for different users
 
-
-
 **Verification:**
-
+Confirm logout clears user session.Test to ensure consistent state across components. Confirm users access personalized dashboards.
 
 Sandhya Paladugu -
 * created vanilla donor, patient pages
 * blood request form created
 * functionality added for blood request
 
-
 **Verification:**
+Verify creation and accessibility. Test data capture accuracy and validation. Test submission process.
 
 
 Pooja Sri Ramineni -
@@ -35,6 +33,7 @@ Pooja Sri Ramineni -
 * time stamps bug fix
 
 **Verification:**
+Confirm form existence and accessibility. Confirm donors receive confirmation messages.
 
 
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
@@ -45,6 +44,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
 
 **Verification:**
+Confirm route accessibility. Verify data retrieval from appropriate source. Validate clear presentation of donation details.
 
 
 Praveen Babu Narni -
@@ -52,8 +52,9 @@ Praveen Babu Narni -
 * table refresh functionality added
 * folder structure updated
 
-
 **Verification:**
+Ensure improved aesthetics and usability. Verify accurate and efficient data refresh. Review for improved organization.
+
 
 
 Manoj Vamanguntla -
@@ -63,7 +64,7 @@ Manoj Vamanguntla -
 
 
 **Verification:**
-
+Confirm authenticated users can access functionalities. Test routes for correct authentication enforcement. Verify components access AuthContext and react to authentication status.
 
 
 **Demonstration Plan:**

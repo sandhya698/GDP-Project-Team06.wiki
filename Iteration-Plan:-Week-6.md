@@ -69,7 +69,7 @@ Manoj Vamanguntla -
 **Verification:**
 Confirm authenticated users can access functionalities. Test routes for correct authentication enforcement. Verify components access AuthContext and react to authentication status.
 
-
+**A concrete plan for demonstrating that every task has been completed.**
 **Demonstration Plan:**
 Showing logout functionality and state clearance.
 Present personalized dashboards based on user roles.

@@ -31,10 +31,9 @@ Aparna Marepally -
 * Successfully refactored the useEffect hook to remove dependencies on the Navigate component. 
 
 Sandhya Paladugu -
-* update sidebar to render dynamic menu list
-* added routes to all pages and updated Home page
-* home page made responsive to sidebar
-* sidebar styling and transition updates
+* added success to server response body
+* basic structure of FAQ page created
+* reusable FAQ accordion
 
 **Verification:**
 
@@ -43,9 +42,9 @@ Sandhya Paladugu -
 * Updated the styling and transitions of the sidebar component, including changes to colors, fonts, sizes, positioning, animations, and transitions to enhance the visual appearance and user experience.
 
 Pooja Sri Ramineni -
-* folder restructur
-* created side bar container with child prop
-* updated all components passin as props to sidebar
+* added developer info to about page
+* Styling to developer cards
+* update FAQ list
 
 **Verification:**
 
@@ -54,10 +53,9 @@ Pooja Sri Ramineni -
 
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
-* updated loading spinner
-* added loading timeout of 500
-* clearing storage on JWT expiry
-* sidebar is set as main comp with router as child
+* stick nav bar and scroll bar hidden
+* landing page creation
+* styling and navigation to landing page
 
 **Verification:**
 
@@ -67,9 +65,9 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
 Praveen Babu Narni -
 
-* sidebar refresh fix & activeclassname warning fix
-* sidebar dynamic redering for diff pages
-* global state fixes
+* animated text to landing page
+* donate button with basic modal
+* adding login page to modal
 
 **Verification:**
 
@@ -79,11 +77,9 @@ Praveen Babu Narni -
 
 Manoj Vamanguntla -
 
-* set jwt token expiry
-* revamped history model
-* route naming changes for dashboard
-* simplified dashboard code
-* minor UI fixes
+* no footer with backdrop
+* modifications to landingpage and routing added
+* login modal page creation
 
 **Verification:**
 

@@ -41,7 +41,7 @@ Sandhya Paladugu -
 * This involved configuring the routing system of the web application.
 * Updated the styling and transitions of the sidebar component, including changes to colors, fonts, sizes, positioning, animations, and transitions to enhance the visual appearance and user experience.
 
-Pooja Sri Ramineni -
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * added developer info to about page
 * Styling to developer cards
 * update FAQ list
@@ -51,8 +51,8 @@ Pooja Sri Ramineni -
 * Created a sidebar container that accepts child components as props, allowing for dynamic rendering within the sidebar.
 * Updated all relevant components to pass as props to the sidebar, ensuring compatibility with the new sidebar structure and enabling dynamic interaction based on user selection.
 
-Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
+Pooja Sri Ramineni -
 * stick nav bar and scroll bar hidden
 * landing page creation
 * styling and navigation to landing page

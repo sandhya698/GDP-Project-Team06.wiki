@@ -41,7 +41,7 @@ Sandhya Paladugu -
 * This involved configuring the routing system of the web application.
 * Updated the styling and transitions of the sidebar component, including changes to colors, fonts, sizes, positioning, animations, and transitions to enhance the visual appearance and user experience.
 
-Chandra Venkata Vijaya Gopal Raju Kalidindi -
+Manoj Vamanguntla -
 * added developer info to about page
 * Styling to developer cards
 * update FAQ list
@@ -75,7 +75,7 @@ Praveen Babu Narni -
 * Enabled dynamic rendering of the sidebar based on the active page or route, allowing it to adjust its content and appearance accordingly.
 * Resolved issues related to global state management within the blood bank system.
 
-Manoj Vamanguntla -
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
 * no footer with backdrop
 * modifications to landingpage and routing added

@@ -20,51 +20,56 @@
 **An assignment of tasks to each group member**
 
 Aparna Marepally -
-* implemented logout using state
-* fixed global state management
-* some fixes
-* Dashboard manager for different users
+* register modal created
+* controller for login and register modals
+* login functionality added to login modal
+* some misc corrections
+* login functionality added to register modal
 
 **Verification:**
 Confirm logout clears user session.Test to ensure consistent state across components. Confirm users access personalized dashboards.
 
 Sandhya Paladugu -
-* created vanilla donor, patient pages
-* blood request form created
-* functionality added for blood request
+* created globalstate using context and reducer
+*dipatch SET_USER from login
+* added name and role to nav using global state
+* manage global state on refresh
 
 **Verification:**
 Verify creation and accessibility. Test data capture accuracy and validation. Test submission process.
 
 Pooja Sri Ramineni -
-* blood donation form created
-* functionality added for blood donation
-* time stamps bug fix
+* some cosmetic changes
+* updated to a new side bar
+* styling added to new sidebar
+* update sidebar to render dynamic menu list
 
 **Verification:**
 Confirm form existence and accessibility. Confirm donors receive confirmation messages.
 
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
-* user requests history route created
-* fetch and display requests history
-* user donations history route created
-* fetch and display user donation history
+* added routes to all pages and updated Home page
+* home page made responsive to sidebar
+* sidebar styling and transitition updates
+* folder restructur
 
 **Verification:**
 Confirm route accessibility. Verify data retrieval from appropriate source. Validate clear presentation of donation details.
 
 Praveen Babu Narni -
-* some cosmetic changes
-* table refresh functionality added
-* folder structure updated
+* created side bar container with child prop
+* updated all components passin as props to sidebar
+* updated loading spinner
+* added loading timeout of 500
 
 **Verification:**
 Ensure improved aesthetics and usability. Verify accurate and efficient data refresh. Review for improved organization.
 
 Manoj Vamanguntla -
-* restriction of donation and blood request
-* auth using router use method in routes
-* upgrade of globalState to AuthContext
+* clearing storage on JWT expiry
+* sidebar is set as main comp with router as child
+* sidebar refresh fix & activeclassname warning fix
+* sidebar dynamic redering for diff pages
 
 **Verification:**
 Confirm authenticated users can access functionalities. Test routes for correct authentication enforcement. Verify components access AuthContext and react to authentication status.

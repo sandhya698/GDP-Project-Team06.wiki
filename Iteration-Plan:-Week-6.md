@@ -28,7 +28,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * login functionality added to register modal
 
 **Verification:**
-Confirm logout clears user session.Test to ensure consistent state across components. Confirm users access personalized dashboards.
+Confirm the display of the register modal trigger.Validate successful completion of the registration process.Verify the presence of the login modal trigger.
 
 Sandhya Paladugu -
 * created globalstate using context and reducer
@@ -37,7 +37,7 @@ Sandhya Paladugu -
 * manage global state on refresh
 
 **Verification:**
-Verify creation and accessibility. Test data capture accuracy and validation. Test submission process.
+Validate understanding of global state concept.Verify that the global state persists even after the application refreshes.Confirm that user data and preferences remain intact post-refresh.
 
 Praveen Babu Narni -
 * some cosmetic changes
@@ -46,7 +46,7 @@ Praveen Babu Narni -
 * update sidebar to render dynamic menu list
 
 **Verification:**
-Confirm form existence and accessibility. Confirm donors receive confirmation messages.
+Validate the introduction of the new sidebar layout.Ensure navigation through the sidebar demonstrates its functionality effectively.
 
 Aparna Marepally -
 * added routes to all pages and updated Home page
@@ -64,7 +64,7 @@ Pooja Sri Ramineni -
 * added loading timeout of 500
 
 **Verification:**
-Ensure improved aesthetics and usability. Verify accurate and efficient data refresh. Review for improved organization.
+Ensure the demonstration reflects the improved user experience.Confirm discussions regarding style and transition updates.Added a 500-millisecond loading timeout to enhance user experience during data retrieval.
 
 Manoj Vamanguntla -
 * clearing storage on JWT expiry
@@ -73,20 +73,20 @@ Manoj Vamanguntla -
 * sidebar dynamic redering for diff pages
 
 **Verification:**
-Confirm authenticated users can access functionalities. Test routes for correct authentication enforcement. Verify components access AuthContext and react to authentication status.
+Implemented functionality to clear localStorage upon JWT expiration for enhanced security and proper user logout.Structured the sidebar as the primary component with the router as its child, facilitating seamless navigation within the blood bank system.
 
 **A concrete plan for demonstrating that every task has been completed.**
 
 **Demonstration Plan:**
-Showing logout functionality and state clearance.
-Present personalized dashboards based on user roles.
-Showcase adaptive content for different user profiles.
-Navigate and showcase layout and features.
-Display and submit a blood request form. 
-Access and display past blood requests.
-Demonstrate accurate and user-friendly display of request history.
-Authenticate and demonstrate access to functionalities.
-
+Confirm successful registration.
+Show login modal trigger.
+Demonstrate state access and update.
+Confirm state persistence.
+Navigate sidebar for functionality.
+Demonstrate improved user experience.
+Show component passing.
+Confirm resolved behavior
+Interact to showcase improvements.
 
 **Verification:**
- validation of each task to ensure the blood bank system's intended functionality and reliability.
+ Confirm clear communication of objectives for each task.Validate smooth transitions between different tasks.The system enhancements and their positive impact on usability and user satisfaction.

@@ -26,9 +26,7 @@ Aparna Marepally -
 * response and state handling of from
 
 **Verification:**
-
-* Successfully simplified the router setup within the blood bank system, reducing complexity and improving maintainability.
-* Successfully refactored the useEffect hook to remove dependencies on the Navigate component. 
+Review relevant useEffect hooks to confirm navigate is no longer a dependency.Verify router-related code for simplified setup and logic.
 
 Sandhya Paladugu -
 * added success to server response body
@@ -36,10 +34,7 @@ Sandhya Paladugu -
 * reusable FAQ accordion
 
 **Verification:**
-
-* Made the Home page responsive to the sidebar, ensuring that the layout adjusts appropriately based on screen size or device type.
-* This involved configuring the routing system of the web application.
-* Updated the styling and transitions of the sidebar component, including changes to colors, fonts, sizes, positioning, animations, and transitions to enhance the visual appearance and user experience.
+Ensure routes are correctly defined for all pages and Home page reflects updates.Verify that the client-side code correctly handles the "success" property in the response body.Examine the codebase to confirm the creation of a new FAQ page component.
 
 Manoj Vamanguntla -
 * added developer info to about page
@@ -47,10 +42,7 @@ Manoj Vamanguntla -
 * update FAQ list
 
 **Verification:**
-
-* Created a sidebar container that accepts child components as props, allowing for dynamic rendering within the sidebar.
-* Updated all relevant components to pass as props to the sidebar, ensuring compatibility with the new sidebar structure and enabling dynamic interaction based on user selection.
-
+Check the about page component to confirm the addition of developer information.Verify that the styling changes enhance the visual presentation of the developer cards, such as layout, colors, fonts, etc.Verify that new questions and answers have been added or existing ones modified as needed.
 
 Pooja Sri Ramineni -
 * stick nav bar and scroll bar hidden
@@ -58,10 +50,7 @@ Pooja Sri Ramineni -
 * styling and navigation to landing page
 
 **Verification:**
-
-* Added a 500-millisecond loading timeout to enhance user experience during data retrieval.
-* Implemented functionality to clear localStorage upon JWT expiration for enhanced security and proper user logout.
-* Structured the sidebar as the primary component with the router as its child, facilitating seamless navigation within the blood bank system.
+Test the behavior by scrolling through the page and observing the navigation bar's position and the visibility of the scroll bar.Check for the existence of a landing page component or template in the codebase.Review the styling files or components related to the landing page to ensure that it has been styled appropriately.
 
 Praveen Babu Narni -
 
@@ -70,10 +59,7 @@ Praveen Babu Narni -
 * adding login page to modal
 
 **Verification:**
-
-* Addressed sidebar refreshing and activeClassName warning issues by updating the sidebar component's behavior and resolving warnings related to activeClassName usage. 
-* Enabled dynamic rendering of the sidebar based on the active page or route, allowing it to adjust its content and appearance accordingly.
-* Resolved issues related to global state management within the blood bank system.
+Verify that the animation is applied to specific text elements on the landing page.Implement a basic modal using HTML, CSS, and JavaScript. When the "Donate" button is clicked, trigger the modal to appear.
 
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
@@ -82,22 +68,22 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * login modal page creation
 
 **Verification:**
-
-* Implemented JWT token expiry functionality to enhance security and manage user sessions effectively.
-* Overhauled the history model to improve structure, efficiency, or functionality.
-* Updated dashboard route names for improved clarity and consistency in navigation.
-* Streamlined dashboard codebase to enhance readability, performance, and maintenance.
+Make necessary changes to the landing page layout, content, and styling according to your requirements.Set up navigation links or buttons that allow users to navigate between different pages or sections of the system.Create a modal component for the login page using HTML, CSS, and JavaScript.
+Ensure that the login modal is visually appealing and user-friendly.
 
 **A concrete plan for demonstrating that every task has been completed.**
 
 Demonstration Plan:
-* Explain how this enhances code clarity and performance by reducing unnecessary dependencies.
-* Showcase the simplified router configuration, highlighting improvements in structure and performance.
-* Highlight enhancements on the Home page and discuss improvements in user navigation.
-* Show how this enhances flexibility and simplifies maintenance.
-* Explain how it improves user experience by providing visual feedback during data loading.
-* Present simplified dashboard code segments, emphasizing improvements in readability, performance, and maintenance.
+Show how the functionality remains unaffected after the change.
+Demonstrate the updated code snippet where navigate is no longer a dependency.
+Showcase the simplified router configuration.
+Display the updated routes for all pages.
+Highlight changes made to the Home page.
+Demonstrate how components are passed as children to the sidebar container.
+Showcase the updated loading spinner.
+Demonstrate how the sidebar dynamically updates its content based on the current page.
 
 **Verification:**
 
-Router configuration is simplified, ensuring efficient navigation management. All pages have routes, including a smoothly navigable Home page. Dashboard code is simplified, optimized for readability, performance, and maintenance, enhancing efficiency and usability.
+The tasks represent a large refactoring and enhancement effort to improve the blood bank system's user experience and code quality. By tackling each task, the system should become more efficient, user-friendly, and robust. Additionally, these modifications are anticipated to improve the application's scalability and maintainability.
+

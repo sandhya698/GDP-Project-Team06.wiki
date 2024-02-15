@@ -14,10 +14,9 @@
 * Due to few previous dependencies
 
 **Which tasks from the previous iteration plan will you move to this current plan?**
-* Dashboard manager for different users
-*  user requests history route created
-* simplified dashboard code
-
+* login functionality added
+* revamped history model
+* blood request form created
 
 **An assignment of tasks to each group member**
 

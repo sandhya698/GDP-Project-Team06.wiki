@@ -31,7 +31,7 @@ Confirm logout clears user session.Test to ensure consistent state across compon
 
 Sandhya Paladugu -
 * created globalstate using context and reducer
-*dipatch SET_USER from login
+* dipatch SET_USER from login
 * added name and role to nav using global state
 * manage global state on refresh
 

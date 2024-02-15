@@ -28,7 +28,7 @@ Manoj Vamanguntla -
 * route naming changes for dashboard
 
 **Verification:**
-Confirm logout clears user session.Test to ensure consistent state across components. Confirm users access personalized dashboards.
+Verify token refresh mechanisms for seamless user sessions.Validate new history model implementation.Confirm updated dashboard route names.
 
 Praveen Babu Narni -
 * simplified dashboard code
@@ -37,7 +37,7 @@ Praveen Babu Narni -
 * fixed global state management
 
 **Verification:**
-Verify creation and accessibility. Test data capture accuracy and validation. Test submission process.
+Simplified codebase for improved performance and maintenance.Ensured fixes enhance user experience without new problems.Verified logout securely logs users out.
 
 Pooja Sri Ramineni -
 * some fixes
@@ -46,7 +46,7 @@ Pooja Sri Ramineni -
 * blood request form created
 
 **Verification:**
-Confirm form existence and accessibility. Confirm donors receive confirmation messages.
+Ensure dashboard displays relevant info based on user roles.Test login with various roles to confirm proper dashboard content.Ensure pages display relevant data for managing donors and patients.
 
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * functionality added for blood request
@@ -55,7 +55,8 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * time stamps bug fix
 
 **Verification:**
-Confirm route accessibility. Verify data retrieval from appropriate source. Validate clear presentation of donation details.
+Confirm blood donation form existence and usability.Test blood donation functionality for seamless integration.Identify and rectify affected timestamps.
+Confirm accurate and consistent timestamp display.
 
 Sandhya Paladugu -
 * user requests history route created
@@ -64,7 +65,7 @@ Sandhya Paladugu -
 * fetch and display user donation history
 
 **Verification:**
-Ensure improved aesthetics and usability. Verify accurate and efficient data refresh. Review for improved organization.
+Verify route existence and accessibility.Test fetching and displaying requests history.Test backend data fetching and display functionality.Validate user authorization for accessing donation history.
 
 Aparna Marepally -
 * some cosmetic changes
@@ -73,20 +74,23 @@ Aparna Marepally -
 * restriction of donation and blood request
 
 **Verification:**
-Confirm authenticated users can access functionalities. Test routes for correct authentication enforcement. Verify components access AuthContext and react to authentication status.
+Enhances user experience by ensuring access to the latest information.Verified the updated structure follows best practices and conventions.Verified only registered donors or authorized personnel can submit requests.Ensured blood requests are processed from verified sources.
 
 **A concrete plan for demonstrating that every task has been completed.**
 
 **Demonstration Plan:**
-Showing logout functionality and state clearance.
-Present personalized dashboards based on user roles.
-Showcase adaptive content for different user profiles.
-Navigate and showcase layout and features.
-Display and submit a blood request form. 
-Access and display past blood requests.
-Demonstrate accurate and user-friendly display of request history.
-Authenticate and demonstrate access to functionalities.
 
+Show updated, intuitive route names.
+Highlight complexity.
+Demonstrate logging in, out, and state benefits.
+Display roles and permissions.
+Show role-specific adjustments.
+Walk through form completion.
+Show initiation and registration.
+Showcase user activities.
+Show retrieval and presentation.
+Attempt unauthorized access.
+Show validation checks.
 
 **Verification:**
- validation of each task to ensure the blood bank system's intended functionality and reliability.
+Overall, verification involves ensuring that each task is effectively demonstrated and that the system's functionality, user experience, and security are enhanced as intended.

@@ -1,11 +1,12 @@
 **What tasks from the previous iteration plan did not get completed? Why did they not get completed?**
-* implemented logout using state
-* Dashboard manager for different users
-* created vanilla donor, patient pages
-* functionality added for blood request
-* user requests history route created
-* fetch and display requests history
-* restriction of donation and blood request
+* register modal created
+* login functionality added to login modal
+* created globalstate using context and reducer
+* manage global state on refresh
+* updated to a new side bar
+* sidebar styling and transitition updates
+* updated all components passin as props to sidebar
+* sidebar refresh fix & activeclassname warning fix
 
 **Why did they not get completed?**
 * More focused on completion primary tasks of the application

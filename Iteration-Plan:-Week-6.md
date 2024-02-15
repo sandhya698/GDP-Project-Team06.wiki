@@ -20,7 +20,7 @@
 
 **An assignment of tasks to each group member**
 
-Aparna Marepally -
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * register modal created
 * controller for login and register modals
 * login functionality added to login modal
@@ -39,7 +39,7 @@ Sandhya Paladugu -
 **Verification:**
 Verify creation and accessibility. Test data capture accuracy and validation. Test submission process.
 
-Pooja Sri Ramineni -
+Praveen Babu Narni -
 * some cosmetic changes
 * updated to a new side bar
 * styling added to new sidebar
@@ -48,7 +48,7 @@ Pooja Sri Ramineni -
 **Verification:**
 Confirm form existence and accessibility. Confirm donors receive confirmation messages.
 
-Chandra Venkata Vijaya Gopal Raju Kalidindi -
+Aparna Marepally -
 * added routes to all pages and updated Home page
 * home page made responsive to sidebar
 * sidebar styling and transitition updates
@@ -57,7 +57,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 **Verification:**
 Confirm route accessibility. Verify data retrieval from appropriate source. Validate clear presentation of donation details.
 
-Praveen Babu Narni -
+Pooja Sri Ramineni -
 * created side bar container with child prop
 * updated all components passin as props to sidebar
 * updated loading spinner

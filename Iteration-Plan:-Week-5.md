@@ -14,7 +14,7 @@
 
 **Which tasks from the previous iteration plan will you move to this current plan?**
 * response and state handling of from
-* revamped history model
+* simplified dashboard code
 
 
 **An assignment of tasks to each group member**

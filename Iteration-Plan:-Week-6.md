@@ -20,7 +20,7 @@
 
 **An assignment of tasks to each group member**
 
-Chandra Venkata Vijaya Gopal Raju Kalidindi -
+Pooja Sri Ramineni -
 * register modal created
 * controller for login and register modals
 * login functionality added to login modal
@@ -57,7 +57,7 @@ Aparna Marepally -
 **Verification:**
 Confirm route accessibility. Verify data retrieval from appropriate source. Validate clear presentation of donation details.
 
-Pooja Sri Ramineni -
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * created side bar container with child prop
 * updated all components passin as props to sidebar
 * updated loading spinner

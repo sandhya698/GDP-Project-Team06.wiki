@@ -57,7 +57,7 @@ Manoj Vamanguntla -
 **Verification:**
 Confirm route accessibility. Verify data retrieval from appropriate source. Validate clear presentation of donation details.
 
-Chandra Venkata Vijaya Gopal Raju Kalidindi -
+Praveen Babu Narni  -
 * created side bar container with child prop
 * updated all components passin as props to sidebar
 * updated loading spinner
@@ -66,7 +66,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 **Verification:**
 Ensure the demonstration reflects the improved user experience.Confirm discussions regarding style and transition updates.Added a 500-millisecond loading timeout to enhance user experience during data retrieval.
 
-Praveen Babu Narni -
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * clearing storage on JWT expiry
 * sidebar is set as main comp with router as child
 * sidebar refresh fix & activeclassname warning fix

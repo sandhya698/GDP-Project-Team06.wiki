@@ -11,7 +11,7 @@
 3.The system MUST allow users to recover their password if they have forgotten. <br>
 4.The system MUST allow donors to manage their profile. <br>
 5.The system MUST allow the donors to manage their blood donation requests. <br>
-5.The system MUST allow users to Accept/deny response from the donor. <br>
+6.The system MUST allow users to Accept/deny response from the donor. <br>
 
 **PATIENT:**<br>
 1.The system MUST allow patient to register as users. <br>

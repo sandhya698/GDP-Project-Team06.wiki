@@ -48,7 +48,7 @@ Aparna Marepally -
 **Verification:**
 Validate the introduction of the new sidebar layout.Ensure navigation through the sidebar demonstrates its functionality effectively.
 
-Praveen Babu Narni -
+Manoj Vamanguntla -
 * added routes to all pages and updated Home page
 * home page made responsive to sidebar
 * sidebar styling and transitition updates
@@ -66,7 +66,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 **Verification:**
 Ensure the demonstration reflects the improved user experience.Confirm discussions regarding style and transition updates.Added a 500-millisecond loading timeout to enhance user experience during data retrieval.
 
-Manoj Vamanguntla -
+Praveen Babu Narni -
 * clearing storage on JWT expiry
 * sidebar is set as main comp with router as child
 * sidebar refresh fix & activeclassname warning fix

@@ -57,7 +57,7 @@ Manoj Vamanguntla -
 **Verification:**
 Confirm route accessibility. Verify data retrieval from appropriate source. Validate clear presentation of donation details.
 
-Chandra Venkata Vijaya Gopal Raju Kalidindi Praveen Babu Narni  -
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * created side bar container with child prop
 * updated all components passin as props to sidebar
 * updated loading spinner

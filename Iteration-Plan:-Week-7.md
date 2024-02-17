@@ -1,6 +1,5 @@
 **What tasks from the previous iteration plan did not get completed? Why did they not get completed?**
 * route naming changes for dashboard
-* simplified dashboard code
 * implemented logout using state
 * Dashboard manager for different users
 * blood request form created

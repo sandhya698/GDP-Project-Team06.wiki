@@ -30,7 +30,6 @@ Manoj Vamanguntla -
 Verify token refresh mechanisms for seamless user sessions.Validate new history model implementation.Confirm updated dashboard route names.
 
 Praveen Babu Narni -
-* simplified dashboard code
 * minor UI fixes
 * implemented logout using state
 * fixed global state management

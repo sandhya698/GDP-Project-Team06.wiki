@@ -28,6 +28,7 @@
 4.The system MUST provide admin side customer support/chat functionality. <br>
 5.The system MUST provide admin dashboard functionality. <br>
 6.The system MUST allow admin to manage blood inventory. <br>
+7.The system MUST allow donors to manage their profile. <br>
 
 **The system SHOULD:**<br>
 1.The system SHOULD allow users to request by blood type. <br>

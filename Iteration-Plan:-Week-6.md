@@ -39,7 +39,7 @@ Sandhya Paladugu -
 **Verification:**
 Validate understanding of global state concept.Verify that the global state persists even after the application refreshes.Confirm that user data and preferences remain intact post-refresh.
 
-Praveen Babu Narni -
+Aparna Marepally -
 * some cosmetic changes
 * updated to a new side bar
 * styling added to new sidebar
@@ -48,7 +48,7 @@ Praveen Babu Narni -
 **Verification:**
 Validate the introduction of the new sidebar layout.Ensure navigation through the sidebar demonstrates its functionality effectively.
 
-Aparna Marepally -
+Praveen Babu Narni -
 * added routes to all pages and updated Home page
 * home page made responsive to sidebar
 * sidebar styling and transitition updates

@@ -19,6 +19,7 @@
 3.The system MUST allow patient to recover their password if they have forgotten. <br>
 4.The system MUST allow patient to request the blood with the blood type they provide. <br>
 5.The system MUST allow users to manage their blood donation requests. <br>
+6.The system MUST allow donors to manage their profile. <br>
 
 
 **ADMIN:**<br>

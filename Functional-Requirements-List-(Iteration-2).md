@@ -10,7 +10,8 @@
 2.The system MUST allow to login for registered Donors if credentials are valid. <br>
 3.The system MUST allow donors to recover their password if they have forgotten. <br>
 4.The system MUST allow donors to manage their profile. <br>
-5.The system MUST allow the donors to manage their blood donation history. <br>
+5.The system MUST allow donors to donate blood based on their blood group.<br>
+6.The system MUST allow the donors to manage their blood donation history. <br>
 
 
 **PATIENT:**<br>

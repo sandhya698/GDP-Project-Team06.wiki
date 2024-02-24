@@ -15,7 +15,8 @@
 * Due to few previous dependencies
 
 **Which tasks from the previous iteration plan will you move to this current plan?**
-* 
+* blood request form created
+* restriction of donation and blood request
 
 **An assignment of tasks to each group member**
 
@@ -26,7 +27,7 @@ Pooja Sri Ramineni -
 * dumped globalState
 
 **Verification:**
-Verify token refresh mechanisms for seamless user sessions.Validate new history model implementation.Confirm updated dashboard route names.
+Mention the recent upgrades aimed at improving user experience, security, and functionality.Demonstrate how the useAuthContext hook is implemented to provide authentication data across the application.
 
 Manoj Vamanaguntla -
 * used proxy from clinet server communication
@@ -35,7 +36,7 @@ Manoj Vamanaguntla -
 * custom hook for logout
 
 **Verification:**
-Simplified codebase for improved performance and maintenance.Ensured fixes enhance user experience without new problems.Verified logout securely logs users out.
+Present the custom hook for logging out users securely from the system. Illustrate how the hook manages token invalidation and clears user data from local storage.
 
 Praveen Babu Narni -
 * implemented auto logout on token expirey
@@ -46,7 +47,7 @@ Praveen Babu Narni -
 * donor dashboard is connected to backend
 
 **Verification:**
-Ensure dashboard displays relevant info based on user roles.Test login with various roles to confirm proper dashboard content.Ensure pages display relevant data for managing donors and patients.
+Showcase the live patient dashboard. Highlight the dynamic image feature, displaying relevant information tailored to each patient.
 
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * Caruousel for donor
@@ -55,8 +56,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * dynamic img on patient dashboard
 
 **Verification:**
-Confirm blood donation form existence and usability.Test blood donation functionality for seamless integration.Identify and rectify affected timestamps.
-Confirm accurate and consistent timestamp display.
+Walk through the enhanced functionality added to the user profile section. Highlight the ability for users to update their profiles easily.
 
 Aparna Marepally -
 * restrictions on quanitity
@@ -73,11 +73,16 @@ Sandhya Paladugu -
 * userUpdate route created
 
 **Verification:**
+Walk through the enhanced functionality added to the user profile section. Highlight the ability for users to update their profiles easily.
 
 **A concrete plan for demonstrating that every task has been completed.**
 
 **Demonstration Plan:**
+* Showcase login and logout processes to ensure seamless authentication.
+* Perform actions on both patient and donor dashboards to verify real-time updates and interactions.
+* Demonstrate admin controls to confirm the effective management of user statuses.
+* Validate the functionality of the My Profile section by updating user information and verifying changes.
 
-.
 
 **Verification:**
+Reinforce the importance of the upgrades in enhancing the Blood Bank System's efficiency, security, and user experience.

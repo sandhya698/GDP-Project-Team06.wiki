@@ -2,7 +2,7 @@
 
 **The system MUST:** <br>
 1.The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users.<br>
-2.The system MUST make FAQs to the users.<br>
+2.The system MUST maintain FAQs to the users.<br>
 3.The system MUST maintain database of registered users securely.<br>
 
 **DONOR:**<br>

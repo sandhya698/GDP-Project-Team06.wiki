@@ -36,42 +36,40 @@ Praveen Babu Narni -
 **Verification:**
 Simplified codebase for improved performance and maintenance.Ensured fixes enhance user experience without new problems.Verified logout securely logs users out.
 
-Pooja Sri Ramineni -
-* some fixes
+Sandhya Paladugu -
 * Dashboard manager for different users
 * created vanilla donor, patient pages
 * blood request form created
-
-**Verification:**
-Ensure dashboard displays relevant info based on user roles.Test login with various roles to confirm proper dashboard content.Ensure pages display relevant data for managing donors and patients.
-
-Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * functionality added for blood request
 * blood donation form created
 * functionality added for blood donation
-* time stamps bug fix
+* user requests history route created
 
 **Verification:**
-Confirm blood donation form existence and usability.Test blood donation functionality for seamless integration.Identify and rectify affected timestamps.
-Confirm accurate and consistent timestamp display.
+Ensure dashboard displays relevant info based on user roles.Test login with various roles to confirm proper dashboard content.Ensure pages display relevant data for managing donors and patients. Confirm blood donation form existence and usability. Test blood donation functionality for seamless integration. Identify and rectify affected timestamps. Confirm accurate and consistent timestamp display. Verify route existence and accessibility.
 
-Sandhya Paladugu -
-* user requests history route created
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * fetch and display requests history
 * user donations history route created
 * fetch and display user donation history
 
 **Verification:**
-Verify route existence and accessibility.Test fetching and displaying requests history.Test backend data fetching and display functionality.Validate user authorization for accessing donation history.
+Test fetching and displaying requests history.Test backend data fetching and display functionality.Validate user authorization for accessing donation history.
 
 Aparna Marepally -
-* some cosmetic changes
 * table refresh functionality added
 * folder structure updated
 * restriction of donation and blood request
+* auth using router use method in routes
 
 **Verification:**
 Enhances user experience by ensuring access to the latest information.Verified the updated structure follows best practices and conventions.Verified only registered donors or authorized personnel can submit requests.Ensured blood requests are processed from verified sources.
+
+Pooja Sri Ramineni -
+* upgrade of globalState to AuthContext
+* move to useAuthContext
+* dump globalState
+* use proxy from client server communication
 
 **A concrete plan for demonstrating that every task has been completed.**
 

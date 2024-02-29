@@ -20,17 +20,7 @@
 
 **An assignment of tasks to each group member**
 
-Pooja Sri Ramineni -
-* auth using router use method in routes
-* upgrade of globalState to AuthContext
-* moved to useAuthContext
-* dumped globalState
-
-**Verification:**
-Mention the recent upgrades aimed at improving user experience, security, and functionality.Demonstrate how the useAuthContext hook is implemented to provide authentication data across the application.
-
 Manoj Vamanaguntla -
-* used proxy from clinet server communication
 * react routes protected using authContext
 * used custom hooks for login and register
 * custom hook for logout

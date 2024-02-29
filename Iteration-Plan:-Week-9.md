@@ -20,15 +20,6 @@
 
 **An assignment of tasks to each group member**
 
-Pooja Sri Ramineni -
-* update user connected to backend
-* changePassword route created
-* change password connected to backend
-
-
-**Verification:**
-Mention the recent upgrades aimed at improving user experience, security, and functionality.Demonstrate how the useAuthContext hook is implemented to provide authentication data across the application.
-
 Manoj Vamanaguntla -
 * sideabr menu added for settings
 * added user ingo to side bar
@@ -65,22 +56,14 @@ Aparna Marepally -
 Verify route existence and accessibility.Test fetching and displaying requests history.Test backend data fetching and display functionality.Validate user authorization for accessing donation history.
 
 Sandhya Paladugu -
-* created my profile modal
-* functinality added to my profile
-* my profile updated
-* userUpdate route created
 
-**Verification:**
-Walk through the enhanced functionality added to the user profile section. Highlight the ability for users to update their profiles easily.
+
+
 
 **A concrete plan for demonstrating that every task has been completed.**
 
 **Demonstration Plan:**
-* Showcase login and logout processes to ensure seamless authentication.
-* Perform actions on both patient and donor dashboards to verify real-time updates and interactions.
-* Demonstrate admin controls to confirm the effective management of user statuses.
-* Validate the functionality of the My Profile section by updating user information and verifying changes.
 
 
 **Verification:**
-Reinforce the importance of the upgrades in enhancing the Blood Bank System's efficiency, security, and user experience.
+

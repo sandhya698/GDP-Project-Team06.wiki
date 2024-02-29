@@ -56,7 +56,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 **Verification:**
 Test fetching and displaying requests history.Test backend data fetching and display functionality.Validate user authorization for accessing donation history.
 
-Aparna Marepally -
+Pooja Sri Ramineni -
 * table refresh functionality added
 * folder structure updated
 * restriction of donation and blood request
@@ -65,7 +65,7 @@ Aparna Marepally -
 **Verification:**
 Enhances user experience by ensuring access to the latest information.Verified the updated structure follows best practices and conventions.Verified only registered donors or authorized personnel can submit requests.Ensured blood requests are processed from verified sources.
 
-Pooja Sri Ramineni -
+Aparna Marepally -
 * upgrade of globalState to AuthContext
 * move to useAuthContext
 * dump globalState

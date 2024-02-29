@@ -28,7 +28,7 @@ Manoj Vamanaguntla -
 **Verification:**
 Present the custom hook for logging out users securely from the system. Illustrate how the hook manages token invalidation and clears user data from local storage.
 
-Praveen Babu Narni -
+Pooja sri Ramineni -
 * implemented auto logout on token expirey
 * patient static dashboard
 * dashbord stats server logic
@@ -65,7 +65,7 @@ Aparna Marepally -
 **Verification:**
 Walk through the enhanced functionality added to the user profile section. Highlight the ability for users to update their profiles easily.
 
-Pooja Sri Ramineni -
+Praveen Babu Narni -
 * update user connected to backend
 * changePassword route created
 * change password connected to backend

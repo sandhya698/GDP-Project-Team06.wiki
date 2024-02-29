@@ -65,6 +65,12 @@ Sandhya Paladugu -
 **Verification:**
 Walk through the enhanced functionality added to the user profile section. Highlight the ability for users to update their profiles easily.
 
+Pooja Sri Ramineni -
+* update user connected to backend
+* changePassword route created
+* change password connected to backend
+
+
 **A concrete plan for demonstrating that every task has been completed.**
 
 **Demonstration Plan:**

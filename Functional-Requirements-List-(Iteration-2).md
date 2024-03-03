@@ -11,7 +11,7 @@
 3.The system MUST allow donors to recover their password if they have forgotten. <br>
 4.The system MUST allow donors to manage their profile. <br>
 5.The system MUST allow donors to donate blood based on their blood group.<br>
-6.The system MUST allow the donors to manage their blood donation history. <br>
+6.The system MUST allow the donors to view their blood donation history. <br>
 
 
 **PATIENT:**<br>
@@ -19,7 +19,7 @@
 2.The system MUST allow to login for registered patient if credentials are valid. <br>
 3.The system MUST allow patient to recover their password if they have forgotten. <br>
 4.The system MUST allow patient to request the blood with the blood type they provide. <br>
-5.The system MUST allow users to manage their blood donation requests. <br>
+5.The system MUST allow users to view their blood donation requests. <br>
 6.The system MUST allow patients to manage their profile. <br>
 
 

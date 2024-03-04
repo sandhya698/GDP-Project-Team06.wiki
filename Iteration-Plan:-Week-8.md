@@ -50,14 +50,13 @@ Walk through the enhanced functionality added to the user profile section. Highl
 
 Sandhya Paladugu -
 * restrictions on quanitity
-* some UI changes
 * fixed admin status controls
+* created my profile modal
 
 **Verification:**
 Verify route existence and accessibility.Test fetching and displaying requests history.Test backend data fetching and display functionality.Validate user authorization for accessing donation history.
 
 Aparna Marepally -
-* created my profile modal
 * functinality added to my profile
 * my profile updated
 * userUpdate route created

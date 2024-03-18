@@ -16,6 +16,7 @@
 7. In the terminal, use the command: cd server and press Enter key.
 8. Run the command npm i and press Enter key and wait for the installation to complete.
 9. The developer can write the code of his requirement in the specific project files
+
 **Directions to run the code for testing:**
 
 **Go to the project repo:** [Project Repo](https://github.com/sandhya698/GDP-Project-Team06/wiki/_new)

@@ -1,14 +1,15 @@
-Tools/services used:
+**Tools/services used:**
 
-Back-end: NodeJS
-Front-end: ReactJS
-Database: MongoDB
-Directions to set up a development environment:
+* Back-end: NodeJS
+* Front-end: ReactJS
+* Database: MongoDB
 
-Go to the project repo: [https://github.com/sandhya698/GDP-Project-Team06/wiki/_new)
-Download the zip file and extract the contents.
-Open the extracted project folder using Visual Studio Code.
-Open the VS Code terminal using the shortcut: Ctrl+`
+**Directions to set up a development environment:**
+
+**Go to the project repo:** [https://github.com/sandhya698/GDP-Project-Team06/wiki/_new)
+1. Download the zip file and extract the contents.
+2. Open the extracted project folder using Visual Studio Code.
+3. Open the VS Code terminal using the shortcut: Ctrl+`
 In the terminal, use the command: cd node-app and press Enter key.
 Run the command npm i and press Enter key and wait for the installation to complete.
 Open another new VS Code terminal using the shortcut: Ctrl+Shift+`

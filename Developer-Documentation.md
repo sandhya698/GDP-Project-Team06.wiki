@@ -6,7 +6,7 @@
 
 **Directions to set up a development environment:**
 
-**Go to the project repo:** [Project Repo](https://github.com/sandhya698/GDP-Project-Team06/wiki/_new)
+**Go to the project repo:** [Project Repo](https://github.com/sandhya698/GDP-Project-Team06/wiki)
 1. Download the zip file and extract the contents.
 2. Open the extracted project folder using Visual Studio Code.
 3. Open the VS Code terminal using the shortcut: Ctrl+`
@@ -19,7 +19,7 @@
 
 **Directions to run the code for testing:**
 
-**Go to the project repo:** [Project Repo](https://github.com/sandhya698/GDP-Project-Team06/wiki/_new)
+**Go to the project repo:** [Project Repo](https://github.com/sandhya698/GDP-Project-Team06/wiki)
 1. Download the zip file and extract the contents.
 2. Open the extracted project folder using Visual Studio Code.
 3. Open the VS Code terminal using the shortcut: Ctrl+`

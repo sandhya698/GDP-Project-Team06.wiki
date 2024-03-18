@@ -10,15 +10,15 @@
 1. Download the zip file and extract the contents.
 2. Open the extracted project folder using Visual Studio Code.
 3. Open the VS Code terminal using the shortcut: Ctrl+`
-In the terminal, use the command: cd node-app and press Enter key.
-Run the command npm i and press Enter key and wait for the installation to complete.
-Open another new VS Code terminal using the shortcut: Ctrl+Shift+`
-In the terminal, use the command: cd react-app and press Enter key.
-Run the command npm i and press Enter key and wait for the installation to complete.
-The developer can write the code of his requirement in the specific project files
-Directions to run the code for testing:
+4. In the terminal, use the command: cd client and press Enter key.
+5. Run the command npm install--force and press Enter key and wait for the installation to complete.
+6. Open another new VS Code terminal using the shortcut: Ctrl+Shift+`
+7. In the terminal, use the command: cd server and press Enter key.
+8. Run the command npm i and press Enter key and wait for the installation to complete.
+9. The developer can write the code of his requirement in the specific project files
+**Directions to run the code for testing:**
 
-Go to the project repo: [Project Repo](https://github.com/AjayKumar1403/REACT-ESPARTO/tree/main)
+**Go to the project repo:** [Project Repo](https://github.com/AjayKumar1403/REACT-ESPARTO/tree/main)
 Download the zip file and extract the contents.
 Open the extracted project folder using Visual Studio Code.
 Open the VS Code terminal using the shortcut: Ctrl+`

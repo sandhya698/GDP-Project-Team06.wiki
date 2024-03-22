@@ -1,7 +1,9 @@
 **Who was present**
 
 Client: Mark Sheng Chai
+
 Teammates:
+
 * Sandhya Paladugu
 * Aparna Marepally
 * Pooja Sri Ramineni
@@ -16,32 +18,46 @@ Teammates:
 **Specific answers given (and who gave them)**
 Client -
 Asked about submissions
+
 Team -
 Yes, We are upto date.
+
 Client -
 How about Application Progress?
+
 Team -
 We are almost done with our functional requirements and working on Live Chat and Scheduling Appointment.
+
 Client -
 What about Tesing?
+
 Team -
 Yes Sir, we are going according to test plan.
+
 Client -
 Explained about testing
+
 Team -
 Good to go with that.
-Clent -
+
+Client -
 Explained further steps(Five steps)
+
 Team -
 Obeyed
+
 Client -
 About Final Presentation(Like two parts and duration)
+
 Team -
 Good to go with that.
+
 Client -
 Appreciated our Application
+
 Client -
 Asked for further queries
+
 Team -
 No, We are good.
 

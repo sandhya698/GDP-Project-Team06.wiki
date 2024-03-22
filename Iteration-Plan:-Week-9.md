@@ -15,7 +15,7 @@
 
 **An assignment of tasks to each group member**
 
-Manoj Vamanaguntla -
+Sandhya Paladugu -
 * sideabr menu added for settings
 * added user ingo to side bar
 * profile page updated to a pageRoute
@@ -48,14 +48,14 @@ Pooja sri Ramineni -
 **Verification:**
 Access the "Forgot Password" page. Enter a registered email address. Check if the server sends a password reset email to the provided email address.
 
-Sandhya Paladugu -Aparna Marepally -
+Manoj Vamanaguntla -
 * reset password connected to backend
 * UI changes to patient dashboard
 
 **Verification:**
 Log in as a patient user. Observe the patient dashboard for any UI changes such as layout adjustments, color schemes, or added functionalities.
 
-Sandhya Paladugu -
+Aparna Marepally -
 * faq page enhancements
 * about page enhancements
 

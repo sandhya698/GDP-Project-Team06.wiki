@@ -43,8 +43,12 @@ Client -
 Asked for further queries
 Team -
 No, We are good.
+
  **Action items: what have you decided you will show the client in your next meeting**
+
 We will do our best to complete Live chat and Appointment Scheduling.
 Ready to work on Testing.
+
 **When is the next meeting (no more than two weeks away)**
+
 5th May 2024

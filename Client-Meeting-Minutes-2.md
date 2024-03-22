@@ -1,4 +1,4 @@
-*** Who was present**
+** Who was present**
 Client: Mark Sheng Chai
 Teammates:
 * Sandhya Paladugu
@@ -7,12 +7,12 @@ Teammates:
 * Chandra Venkata Vijaya Gopal Raju Kalidindi
 * Manoj Vamanguntla
 
-*** Meeting agenda**
+ **Meeting agenda**
 * Midterm Presentation
 * Developer Documentation
 
-*** Specific questions asked (and who asked them)**
-*** Specific answers given (and who gave them)**
+**Specific questions asked (and who asked them)**
+**Specific answers given (and who gave them)**
 Client -
 Asked about submissions
 Team -
@@ -43,8 +43,8 @@ Client -
 Asked for further queries
 Team -
 No, We are good.
-* * Action items: what have you decided you will show the client in your next meeting
+ **Action items: what have you decided you will show the client in your next meeting**
 We will do our best to complete Live chat and Appointment Scheduling.
 Ready to work on Testing.
-* * When is the next meeting (no more than two weeks away)
+**When is the next meeting (no more than two weeks away)**
 5th May 2024

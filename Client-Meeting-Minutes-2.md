@@ -1,4 +1,4 @@
-** Who was present**
+**Who was present**
 Client: Mark Sheng Chai
 Teammates:
 * Sandhya Paladugu

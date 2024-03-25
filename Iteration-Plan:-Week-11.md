@@ -23,35 +23,46 @@
 Sandhya Paladugu -
 * basic structure created for live chat
 
-Verification: Access the application and navigate to the profile page. Confirm that the profile page now functions as a pageRoute, meaning it has its own URL.
+Verification: Set up a frontend interface for live chat using HTML, CSS, and JavaScript.
+Implement WebSocket or a similar technology for real-time communication.
 
 Praveen Babu Narni -
 * admin chat skeleton
 
-Verification: Log in to the application. Check the sidebar for the presence of a logout button or link.
+Verification: Create an admin dashboard with login functionality.
+Implement a chat interface for admins to communicate with users.
 
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * find users list route in node
 
-Verification: Access the login page. Look for a "Forgot Password" link.
+Verification: Utilize a database (such as MongoDB or MySQL) to store user data.
+Secure the endpoint with appropriate authentication and authorization mechanisms.
 
 Pooja sri Ramineni -
 * chat API
 
-Verification: Access the "Forgot Password" page. Enter a registered email address. Check if the server sends a password reset email to the provided email address.
+Verification: Include functionalities such as starting a chat, ending a chat, retrieving chat history, etc.
+Implement error handling and validation for API requests.
 
 Manoj Vamanaguntla -
 * message API
 
-Verification: Log in as a patient user. Observe the patient dashboard for any UI changes such as layout adjustments, color schemes, or added functionalities.
+Verification: Implement features like message encryption, file attachment support, etc., if needed.
+Ensure that messages are delivered in real-time using technologies like WebSockets or long-polling.
 
 Aparna Marepally -
 * chat context api
 
-Verification: Log into pages and checking the functionalities added are working or not.
+Verification: Implement endpoints for updating and retrieving chat context data.
+Secure sensitive information and validate input data to prevent security vulnerabilities.
 
-A concrete plan for demonstrating that every task has been completed.
+* A concrete plan for demonstrating that every task has been completed.
 
-Demonstration Plan:
-* Navigate to the Live chat page and verify.
-Verification: Ensure that all necessary user profile information is displayed accurately. Optionally, demonstrate the process of live chat.
+**Demonstration Plan:**
+* Define requirements clearly.
+* Design the API endpoints and data models.
+* Implement server-side logic using Node.js.
+* Develop frontend components if required.
+* Test thoroughly to ensure functionality and security.
+* Document the APIs for future reference.
+**Verification: **Make sure to consider security aspects such as authentication, authorization, data validation, and encryption throughout the development process, especially when dealing with sensitive information like user data in a blood bank system.

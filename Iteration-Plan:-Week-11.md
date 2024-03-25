@@ -56,7 +56,7 @@ Aparna Marepally -
 Verification: Implement endpoints for updating and retrieving chat context data.
 Secure sensitive information and validate input data to prevent security vulnerabilities.
 
-* A concrete plan for demonstrating that every task has been completed.
+**A concrete plan for demonstrating that every task has been completed.**
 
 **Demonstration Plan:**
 * Define requirements clearly.
@@ -65,4 +65,5 @@ Secure sensitive information and validate input data to prevent security vulnera
 * Develop frontend components if required.
 * Test thoroughly to ensure functionality and security.
 * Document the APIs for future reference.
+
 **Verification: **Make sure to consider security aspects such as authentication, authorization, data validation, and encryption throughout the development process, especially when dealing with sensitive information like user data in a blood bank system.

@@ -66,4 +66,4 @@ Secure sensitive information and validate input data to prevent security vulnera
 * Test thoroughly to ensure functionality and security.
 * Document the APIs for future reference.
 
-**Verification: **Make sure to consider security aspects such as authentication, authorization, data validation, and encryption throughout the development process, especially when dealing with sensitive information like user data in a blood bank system.
+**Verification**: Make sure to consider security aspects such as authentication, authorization, data validation, and encryption throughout the development process, especially when dealing with sensitive information like user data in a blood bank system.

@@ -23,7 +23,7 @@ Sandhya Paladugu -
 **Verification:**
 Access the application and navigate to the profile page. Confirm that the profile page now functions as a pageRoute, meaning it has its own URL.
 
-Praveen Babu Narni -
+Manoj Vamanaguntla -
 * side bar clean up
 * logout functinality added to sidebar
 * logout enhancements
@@ -48,7 +48,7 @@ Pooja sri Ramineni -
 **Verification:**
 Access the "Forgot Password" page. Enter a registered email address. Check if the server sends a password reset email to the provided email address.
 
-Manoj Vamanaguntla -
+Praveen Babu Narni  -
 * reset password connected to backend
 * UI changes to patient dashboard
 

@@ -21,6 +21,7 @@
 Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * render chats list
 * added scrolling to user chats
+
 Verification: Render Chats List: Implemented functionality to display a list of chats, likely showing ongoing conversations related to blood donation requests, donor inquiries, or general discussions.
 
 Added Scrolling to User Chats: Enabled scrolling within the user chats interface, ensuring users can navigate through their conversations efficiently, especially if the list of chats is long.

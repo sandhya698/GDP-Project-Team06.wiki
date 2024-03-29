@@ -1,12 +1,12 @@
-*Test Plan: TransefuseNow*
+**Test Plan: TransefuseNow**
 
-*Introduction:*
+**Introduction**:
 This test plan outlines the testing strategy for the Blood Donation System, focusing on donor and patient functionalities, administrative features, and additional optional features. The goal is to ensure the system's functionality, security, and user-friendliness.
 
-*Purpose of the Document:*
+**Purpose of the Document**:
 This document serves as a guide for the testing team to validate the Blood Donation System's key functionalities and features, ensuring a reliable and secure platform.
 
-*Summary of Goals:*
+**Summary of Goals**:
 The primary goals of this test plan include:
 
 Verifying user registration and login processes.
@@ -17,13 +17,13 @@ Evaluating admin functionalities.
 Testing customer support/chat, dashboard, and blood inventory management.
 Ensuring database security and user-friendly interfaces.
 
-*Constraints:*
+**Constraints**:
 Limited resources may affect the depth and extent of testing, prioritizing critical features for thorough examination.
 
-*References:*
+**References**:
 Functional Requirements Document (FReD) for ESPARTA.
 
-*Functional Requirements:*
+**Functional Requirements**:
 
 The   system MUST allow donor to register as users.
 The system MUST allow to login for   registered Donors if credentials are valid.
@@ -51,23 +51,25 @@ The   system MAY allow users to share their donation status on social media   pl
 The system MAY include a blood   donation scheduler that recommends optimal donation intervals.
 The   system MAY implement a blood donation loyalty program for donors.
 
-Features to be Tested:
+**Features to be Tested**:
 
-Donor Functionality:
+**Donor Functionality**:
 
 Verify donor registration.
 Test donor login with valid credentials.
 Validate password recovery for donors.
 Assess donor profile management.
 Test blood donation request creation and management.
-Patient Functionality:
+
+**Patient Functionality**:
 
 Verify patient registration.
 Test patient login with valid credentials.
 Validate password recovery for patients.
 Test blood request creation based on blood type.
 Assess patient profile management.
-Admin Functionality:
+
+**Admin Functionality**:
 
 Verify admin login with valid credentials.
 Assess admin user profile administration.
@@ -76,10 +78,8 @@ Validate admin-side customer support/chat.
 Test admin dashboard functionality.
 Assess blood inventory management.
 
-
-
-*Features not to be Tested:*
-Blood Donation Scheduler:
+**Features not to be Tested**:
+**Blood Donation Scheduler**:
 
 The scheduler functionality will not be tested in this phase.
 Blood Donation Loyalty Program:
@@ -87,34 +87,35 @@ Blood Donation Loyalty Program:
 The loyalty program will not be tested in this phase.
 1. Offline Mode (Excluded due to resource constraints)
 
-*Approach:*
+**Approach**:
 Required Tools:
 
 Testing framework (e.g., Selenium for UI testing, JUnit for unit testing).
 Load testing tools (e.g., Apache JMeter).
 Security testing tools (e.g., OWASP ZAP).
 
-Methods:
+**Methods:**
 
-Functional Testing:
+**Functional Testing**:
 
 Validate user registration and login processes.
 Test profile management for donors and patients.
 Assess blood donation request processes.
 Evaluate admin functionalities.
-Security Testing:
+
+**Security Testing**:
 
 Validate the security of the database and user authentication.
 Conduct penetration testing using tools like OWASP ZAP.
 Test Deliverables:
 
-For each functional requirement:
+**For each functional requirement**:
 
-Donor Functionality:
+**Donor Functionality**:
 
-How it will be tested: Automated and manual functional testing.
+**How it will be tested**: Automated and manual functional testing.
 
-Test Cases:
+**Test Cases**:
 
 General Case: Successful donor registration and login.
 Error Case: Testing system response to invalid login credentials.

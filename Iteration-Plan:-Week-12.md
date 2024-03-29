@@ -14,7 +14,7 @@
 
 * added scrolling to user chats
 * updating current chat
-* 
+* chat context api
 
 **An assignment of tasks to each group member**
 

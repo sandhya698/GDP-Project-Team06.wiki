@@ -22,7 +22,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * render chats list
 * added scrolling to user chats
 
-Verification: Render Chats List: Implemented functionality to display a list of chats, likely showing ongoing conversations related to blood donation requests, donor inquiries, or general discussions.
+**Verification**: Render Chats List: Implemented functionality to display a list of chats, likely showing ongoing conversations related to blood donation requests, donor inquiries, or general discussions.
 
 Added Scrolling to User Chats: Enabled scrolling within the user chats interface, ensuring users can navigate through their conversations efficiently, especially if the list of chats is long.
 
@@ -30,7 +30,7 @@ Sandhya Paladugu -
 * ability to list potentials users for new chat
 * updating current chat
 
-Verification: Ability to List Potential Users for New Chat: Provided a feature to list potential users for initiating new chats, facilitating communication between blood donors, recipients, and administrators.
+**Verification**: Ability to List Potential Users for New Chat: Provided a feature to list potential users for initiating new chats, facilitating communication between blood donors, recipients, and administrators.
 
 Updating Current Chat: Implemented real-time updates for the current chat interface, ensuring that users receive new messages promptly and can see any changes or additions to the conversation thread.
 
@@ -38,7 +38,7 @@ Praveen Babu Narni -
 * get messages for selected chat
 * send message function
 
-Verification: Get Messages for Selected Chat: Enabled functionality to retrieve messages specific to the selected chat, allowing users to view their conversation history with other users or administrators.
+**Verification**: Get Messages for Selected Chat: Enabled functionality to retrieve messages specific to the selected chat, allowing users to view their conversation history with other users or administrators.
 
 Send Message Function: Implemented the ability for users to send messages within the chat interface, facilitating communication between different stakeholders in the blood bank system.
 
@@ -46,7 +46,7 @@ Manoj Vamanaguntla -
 * socket setup for server
 * adding users and getting online users
 
-Verification: Socket Setup for Server: Established socket connections on the server-side to enable real-time communication between clients, ensuring instant message delivery and updates.
+**Verification**: Socket Setup for Server: Established socket connections on the server-side to enable real-time communication between clients, ensuring instant message delivery and updates.
 
 Adding Users and Getting Online Users: Implemented mechanisms to add users to the system and retrieve a list of online users, allowing for dynamic interaction between users within the blood bank system.
 
@@ -54,7 +54,7 @@ Aparna Marepally -
 * handling online status
 * handling chat messages via socket
 
-Verification: Handling Online Status: Implemented functionality to track the online status of users, indicating when they are active and available for communication within the system.
+**Verification**: Handling Online Status: Implemented functionality to track the online status of users, indicating when they are active and available for communication within the system.
 
 Handling Chat Messages via Socket: Implemented logic to handle chat messages sent and received via socket connections, ensuring seamless communication between users in real-time.
 
@@ -63,7 +63,7 @@ Pooja sri Ramineni -
 * display last message
 * fix auto display of new chat
 
-Verification: Auto-Scroll of Messages: Implemented auto-scroll functionality within the chat interface, ensuring that users always see the latest messages without having to manually scroll down.
+**Verification**: Auto-Scroll of Messages: Implemented auto-scroll functionality within the chat interface, ensuring that users always see the latest messages without having to manually scroll down.
 
 Display Last Message: Enabled display of the last message in each chat conversation, providing users with a quick overview of recent activity within their chats.
 

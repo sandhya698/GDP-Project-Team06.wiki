@@ -9,7 +9,7 @@
 **Go to the project repo:** [Project Repo](https://github.com/sandhya698/GDP-Project-Team06/wiki)
 
 * _**Download and Extract Files:**_ Download the zip file and extract its contents to the desired location.
-* _** Open Project in Visual Studio Code:**_ Launch Visual Studio Code and open the extracted project folder.
+* _**Open Project in Visual Studio Code:**_ Launch Visual Studio Code and open the extracted project folder.
 * _**Access VS Code Terminal:**_ <br>
 •	Click on more Options on the top of the screen.<br>
 •	navigate to Terminal.<br>

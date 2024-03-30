@@ -31,7 +31,7 @@ Manoj Vamanaguntla -
 **Verification:**
 Log in to the application. Check the sidebar for the presence of a logout button or link.
 
-Chandra Venkata Vijaya Gopal Raju Kalidindi -
+Praveen Babu Narni-
 * forgot password vanilla page created
 * security question added for password recovery
 * server route created for reset password
@@ -48,7 +48,7 @@ Pooja sri Ramineni -
 **Verification:**
 Access the "Forgot Password" page. Enter a registered email address. Check if the server sends a password reset email to the provided email address.
 
-Praveen Babu Narni  -
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * reset password connected to backend
 * UI changes to patient dashboard
 

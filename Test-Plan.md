@@ -1,234 +1,329 @@
 **Test Plan: TransefuseNow**
 
-**Introduction**:
-This test plan outlines the testing strategy for the Blood Donation System, focusing on donor and patient functionalities, administrative features, and additional optional features. The goal is to ensure the system's functionality, security, and user-friendliness.
+**Introduction:  
 
-**Purpose of the Document**:
-This document serves as a guide for the testing team to validate the Blood Donation System's key functionalities and features, ensuring a reliable and secure platform.
+This test plan outlines the testing strategy for the Blood Donation System, focusing on donor and patient functionalities, administrative features, and additional optional features. The goal is to ensure the system's functionality, security, and user-friendliness. 
 
-**Summary of Goals**:
-The primary goals of this test plan include:
+**Purpose of the Document: ** 
 
-Verifying user registration and login processes.
-Validating password recovery functionality.
-Testing profile management for donors and patients.
-Assessing blood donation request processes.
-Evaluating admin functionalities.
-Testing customer support/chat, dashboard, and blood inventory management.
-Ensuring database security and user-friendly interfaces.
+This document serves as a guide for the testing team to validate the Blood Donation System's key functionalities and features, ensuring a reliable and secure platform. 
 
-**Constraints**:
-Limited resources may affect the depth and extent of testing, prioritizing critical features for thorough examination.
+**Summary of Goals**:  
 
-**References**:
-Functional Requirements Document (FReD) for ESPARTA.
+**The primary goals of this test plan include**: 
 
-**Functional Requirements**:
+Verifying user registration and login processes. Validating password recovery functionality. Testing profile management for donors and patients. Assessing blood donation request processes. Evaluating admin functionalities. Testing customer support/chat, dashboard, and blood inventory management. Ensuring database security and user-friendly interfaces. 
 
-The   system MUST allow donor to register as users.
-The system MUST allow to login for   registered Donors if credentials are valid.
-The   system MUST allow users to recover their password if they have forgotten.
-The system MUST allow donors to   manage their profile.
-The   system MUST allow the donors to manage their blood donation requests.
-The system MUST allow patient to   register as users.
-The   system MUST allow to login for registered patient if credentials are valid.
-The system MUST allow patient to   recover their password if they have forgotten.
-The   system MUST allow patient to request the blood with the blood type they   provide.
-The system MUST allow patients to   manage their profile.
-The   system MUST allow users to manage their blood donation requests.
-The system MUST authorize admins   if credentials are valid.
-The   system MUST allow admin to administrate the user profiles.
-The system MUST enable admin to   administrate the donation relationship.
-The   system MUST provide admin side customer support/chat functionality.
-The system MUST provide admin   dashboard functionality.
-The   system MUST allow admin to manage blood inventory.
-The system MUST provide an   assistance platform like live chat to contribute immediate assistance to the   users.
-The   system MUST make FAQs to the users.
-The system MUST maintain database   of registered users securely.
-The   system SHOULD allow users to request by blood type.
-The system SHOULD offer a   user-friendly interface for registering and updating user information.
-The   system MAY allow users to share their donation status on social media   platforms.
-The system MAY include a blood   donation scheduler that recommends optimal donation intervals.
-The   system MAY implement a blood donation loyalty program for donors.
+**Constraints**:  
 
-**Features to be Tested**:
+Limited resources may affect the depth and extent of testing, prioritizing critical features for thorough examination. 
 
-**Donor Functionality**:
+References: Functional Requirements Document (FRD) for TransfuseNow [(functional requirements).](https://github.com/sandhya698/GDP-Project-Team06/wiki/Functional-Requirements) 
 
-Verify donor registration.
-Test donor login with valid credentials.
-Validate password recovery for donors.
-Assess donor profile management.
-Test blood donation request creation and management.
+**Functional Requirements**: 
 
-**Patient Functionality**:
+The system MUST allow donors to register as users.  
 
-Verify patient registration.
-Test patient login with valid credentials.
-Validate password recovery for patients.
-Test blood request creation based on blood type.
-Assess patient profile management.
+The system MUST allow to login for registered Donors if credentials are valid.  
 
-**Admin Functionality**:
+The system MUST allow users to recover their password if they have forgotten.  
 
-Verify admin login with valid credentials.
-Assess admin user profile administration.
-Test donation relationship administration.
-Validate admin-side customer support/chat.
-Test admin dashboard functionality.
-Assess blood inventory management.
+The system MUST allow donors to manage their profile.  
 
-**Features not to be Tested**:
-**Blood Donation Scheduler**:
+The system MUST allow the donors to manage their blood donation requests.  
 
-The scheduler functionality will not be tested in this phase.
-Blood Donation Loyalty Program:
+ 
 
-The loyalty program will not be tested in this phase.
-1. Offline Mode (Excluded due to resource constraints)
+The system MUST allow patients to register as users.  
 
-**Approach**:
-Required Tools:
+The system MUST allow to login for registered patient if credentials are valid.  
 
-Testing framework (e.g., Selenium for UI testing, JUnit for unit testing).
-Load testing tools (e.g., Apache JMeter).
-Security testing tools (e.g., OWASP ZAP).
+The system MUST allow patients to recover their password if they have forgotten.  
 
-**Methods:**
+The system MUST allow the patient to request the blood with the blood type they provide.  
 
-**Functional Testing**:
+The system MUST allow patients to manage their profile.  
 
-Validate user registration and login processes.
-Test profile management for donors and patients.
-Assess blood donation request processes.
-Evaluate admin functionalities.
+The system MUST allow users to manage their blood donation requests.  
 
-**Security Testing**:
+ 
 
-Validate the security of the database and user authentication.
-Conduct penetration testing using tools like OWASP ZAP.
-Test Deliverables:
+The system MUST authorize admins if credentials are valid.  
 
-**For each functional requirement**:
+The system MUST allow admin to administrate the user profiles.  
 
-**Donor Functionality**:
+The system MUST enable admin to administrate the donation relationship.  
 
-**How it will be tested**: Automated and manual functional testing.
+The system MUST provide admin dashboard functionality.  
 
-**Test Cases**:
+The system MUST allow admin to manage blood inventory.  
 
-General Case: Successful donor registration and login.
-Error Case: Testing system response to invalid login credentials.
-Edge Case: Testing profile management with various input scenarios.
-Pass/Fail Criteria:
+ 
 
-General Case: Donor functionality should work without errors.
-Error Case: The system should handle invalid credentials gracefully.
-Edge Case: Profile management should handle various scenarios without data corruption.
-Patient Functionality:
+The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users.  
 
-How it will be tested: Automated and manual functional testing.
+The system MUST make FAQs to the users.  
 
-Test Cases:
+The system MUST maintain a database of registered users securely. 
 
-General Case: Successful patient registration and login.
-Error Case: Testing system response to invalid login credentials.
-Edge Case: Testing blood request creation with various blood types.
-Pass/Fail Criteria:
+The system SHOULD allow users to request by blood type.  
 
-General Case: Patient functionality should work without errors.
-Error Case: The system should handle invalid credentials gracefully.
-Edge Case: Blood request creation should work for various blood types.
-Admin Functionality:
+The system SHOULD offer a user-friendly interface for registering and updating user information.  
 
-How it will be tested: Automated and manual functional testing.
+The system MAY allow users to share their donation status on social media platforms.  
 
-Test Cases:
+The system MAY include a blood donation scheduler that recommends optimal donation intervals.  
 
-General Case: Successful admin login and dashboard functionality.
-Error Case: Testing system response to invalid login credentials.
-Edge Case: Testing blood inventory management.
-Pass/Fail Criteria:
+The system MAY implement a blood donation loyalty program for donors. 
 
-General Case: Admin functionality should work without errors.
-Error Case: The system should handle invalid credentials gracefully.
-Edge Case: Blood inventory management should work without data discrepancies.
+ 
 
+ 
 
----
+**Features to be Tested**: 
 
-| Test Case ID | Test Case Description           | Created By | Reviewed By | Version | 
-|--------------|--------------------------------|------------|-------------|---------|
-| 1            | Test the Login Functionality  | Sandhya     | Aparna     | 2.1     |
+Verify the encryption and secure storage of user credentials. 
 
-### QA Tester’s Log
+**Donor Functionality**: 
 
-| Tester's Name | Date Tested | Test Case (Pass/Fail/Not Executed) |
-|---------------|-------------|--------------------------------------|
-|               |             |                                      |
-|               |             |                                      |
-|               |             |                                      |
-|               |             |                                      |
+Verify donor registration.  
 
-### Test Scenarios
-*Prerequisites:*
-1. Access to Chrome Browser
+Test donor login with valid credentials.  
 
-*Test Data:*
-1. Userid = ajay
-2. Pass = 123
-3. 
-4. 
+Validate password recovery for donors.  
 
-#### Test Scenario:
-Verify on entering valid userid and password, the customer can login
+Assess donor profile management.  
 
-| Step # | Step Details            | Expected Results        | Actual Results | Pass / Fail / Not executed / Suspended |
-|--------|-------------------------|-------------------------|----------------|----------------------------------------|
-| 1      | Navigate to localhost:3000 | Site should open     | As Expected    | Pass                                   |
-| 2      | Enter Userid & Password    | Credential can be entered | As Expected    | Pass                                   |
-| 3      | Click Submit               | Customer is logged in  | As Expected    | Pass                                   |
-| 4      |                           |                         |                |                                        |
+Test blood donation request creation and management.  
 
+**Patient Functionality**: 
 
----
+Verify patient registration.  
 
-| Test Case ID | Test Case Description           | Created By | Reviewed By | Version |
-|--------------|--------------------------------|------------|-------------|---------|
-| 2            | Test the Register Functionality | Aparna   | Sandhya     |         |
+Test patient login with valid credentials.  
 
-### QA Tester’s Log
+Validate password recovery for patients.  
 
-| Tester's Name | Date Tested | Test Case (Pass/Fail/Not Executed) |
-|---------------|-------------|--------------------------------------|
-|               |             |                                      |
-|               |             |                                      |
-|               |             |                                      |
-|               |             |                                      |
+Test blood request creation based on blood type.  
 
-### Test Conditions
+Assess patient profile management.  
 
-*Prerequisites:*
-1. 
-2. 
-3. 
-4. 
+**Admin Functionality**: 
 
-#### Test Scenario:
+Verify admin login with valid credentials. 
 
-*Prerequisites:*
+ Assess admin user profile administration.  
 
-| S # | Prerequisites:             | Test Data Requirement |
-|-----|----------------------------|-----------------------|
-| 1   |                            |                       |
-| 2   |                            |                       |
-| 3   |                            |                       |
-| 4   |                            |                       |
+Test donation relationship administration.  
 
-| Step # | Step Details           | Expected Results       | Actual Results | Pass / Fail / Not executed / Suspended |
-|--------|------------------------|------------------------|----------------|----------------------------------------|
-| 1      | Click on Sign up       | Form should open       |                |                                        |
-| 2      | Enter the user name    | Take the input         |                |                                        |
-| 3      | Click on Sign up       | Alert saved success    |                |                                        |
+Validate admin-side customer support/chat.  
 
----                              |
+Test admin dashboard functionality. 
+
+Assess blood inventory management. 
+
+Features not to be Tested:  
+
+**Blood Donation Schedule**r: 
+
+The scheduler functionality will not be tested in this phase.  
+
+Blood Donation Loyalty Program: 
+
+The loyalty program will not be tested in this phase. 
+
+Offline Mode (Excluded due to resource constraints) 
+
+**Approach**:  
+
+**Required Tools**: 
+
+Testing framework (e.g., Selenium for UI testing, JUnit for unit testing). 
+
+Load testing tools (e.g., Apache JMeter).  
+
+Security testing tools (e.g., OWASP ZAP). 
+
+**Methods**: 
+
+User Interface (UI) Testing 
+
+Integration Testing 
+
+User Acceptance Testing (UAT) 
+
+**Test Deliverables**: 
+
+**Donor Registration and Login**: 
+
+**How it will be tested**: 
+
+Unit tests for donor login and registration components. 
+
+**Test Cases**: 
+
+**General cases**: Valid donor login credentials, successful donor registration. 
+
+**Error cases**: Incorrect password for login, invalid email format, insufficient details for registration. 
+
+**Edge cases**: Password recovery scenarios for donors. 
+
+**Pass/Fail Criteria**: 
+
+Unit tests: 100% passing rate. 
+
+System tests: All test cases pass. 
+
+Donor Profile Management: 
+
+**How it will be tested**: 
+
+Unit tests for updating donor profile information. 
+
+System tests for end-to-end profile management flow. 
+
+**Test Cases**: 
+
+General cases: Donor updates profile information successfully. 
+
+Error cases: Unable to save changes to the profile. 
+
+Edge cases: Testing profile updates with various data inputs. 
+
+**Pass/Fail Criteria**: 
+
+Unit tests: 100% passing rate. 
+
+System tests: All test cases pass. 
+
+Patient login and Registration: 
+
+**How it will be tested**: 
+
+Unit tests for patient login and registration components. 
+
+**Test Cases**: 
+
+General cases: Valid patient login credentials, successful patient registration. 
+
+Error cases: Incorrect password for login, invalid email format, insufficient details for registration. 
+
+Edge cases: Password recovery scenarios for patients. 
+
+**Pass/Fail Criteria**: 
+
+Unit tests: 100% passing rate. 
+
+System tests: All test cases pass. 
+
+**Blood Donation Request**: 
+
+**How it will be tested**: 
+
+Unit tests for blood donation request functionality. 
+
+System tests for end-to-end blood donation request flow. 
+
+**Test Cases**: 
+
+General cases: Patient successfully requests blood with the specified blood type. 
+
+Error cases: Unable to submit a blood donation request. 
+
+Edge cases: Testing blood donation requests with various blood types. 
+
+**Pass/Fail Criteria**: 
+
+Unit tests: 100% passing rate. 
+
+System tests: All test cases pass. 
+
+Patient Profile Management: 
+
+**How it will be tested**: 
+
+Unit tests for updating patient profile information. 
+
+System tests for end-to-end profile management flow. 
+
+**Test Cases**: 
+
+General cases: Patient updates profile information successfully. 
+
+Error cases: Unable to save changes to the profile. 
+
+Edge cases: Testing profile updates with various data inputs. 
+
+**Pass/Fail Criteria**: 
+
+Unit tests: 100% passing rate. 
+
+System tests: All test cases pass. 
+
+Admin login and Functionality: 
+
+How it will be tested: 
+
+Unit tests for admin login functionality. 
+
+System tests for admin authorization and functionality. 
+
+**Test Cases**: 
+
+General cases: Admin logs in successfully and can access admin dashboard. 
+
+Error cases: Admin login fails with incorrect credentials. 
+
+Edge cases: Testing admin authorization with different permission levels. 
+
+**Pass/Fail Criteria**: 
+
+Unit tests: 100% passing rate. 
+
+System tests: All test cases pass. 
+
+ 
+
+**Assistance Platform and FAQs**: 
+
+**How it will be tested**: 
+
+Unit tests for live chat functionality and FAQ retrieval. 
+
+System tests for end-to-end assistance platform and FAQs. 
+
+**Test Cases**: 
+
+General cases: Users can access live chat for immediate assistance, users can access FAQs. 
+
+Error cases: Live chat not available, FAQs not accessible. 
+
+Edge cases: Testing live chat and FAQ functionality under heavy load. 
+
+**Pass/Fail Criteria**: 
+
+Unit tests: 100% passing rate. 
+
+System tests: All test cases pass. 
+
+Security and Database Management: 
+
+**How it will be tested**: 
+
+Security audits for user data storage and access. 
+
+Database integrity tests. 
+
+**Test Cases**: 
+
+General cases: User data is securely stored and accessed with proper authentication. 
+
+Error cases: Unauthorized access attempts are blocked, data encryption is implemented correctly. 
+
+Edge cases: Testing database scalability and failover mechanisms. 
+
+**Pass/Fail Criteria**: 
+
+Security audits: No critical vulnerabilities found. 
+
+Database tests: Data integrity maintained under all

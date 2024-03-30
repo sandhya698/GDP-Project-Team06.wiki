@@ -1,10 +1,10 @@
 **Test Plan: TransefuseNow**
 
-**Introduction:  
+**Introduction**:  
 
 This test plan outlines the testing strategy for the Blood Donation System, focusing on donor and patient functionalities, administrative features, and additional optional features. The goal is to ensure the system's functionality, security, and user-friendliness. 
 
-**Purpose of the Document: ** 
+**Purpose of the Document**: 
 
 This document serves as a guide for the testing team to validate the Blood Donation System's key functionalities and features, ensuring a reliable and secure platform. 
 

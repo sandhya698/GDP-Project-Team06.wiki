@@ -11,18 +11,22 @@
 9.The system MUST provide admin dashboard functionality. <br>
 
 **Completed (Has tests but needs more tests or fixes)** <br>
+
 1.The system MUST allow the donors to view their blood donation history. <br>
 2.The system MUST allow users to view their blood donation requests. <br>
 6.The system MUST allow admin to manage blood inventory. <br>
 7.The system MUST allow donors to manage their profile. <br>
 
 **Completed (Untestable)** <br>
+
 1.The system MUST maintain FAQs to the users. <br>
 
 **Completed (Untested)** <br>
+
 1.The system MUST maintain database of registered users securely. <br>
 
 **Uncompleted** <br>
+
 1.The system MUST provide an assistance platform like live chat to contribute immediate assistance to the users. <br>
 2.The system MUST allow scheduling the appointment for the blood donation. <br>
 3.The system MUST allow scheduling the appointment for the blood donation. <br>

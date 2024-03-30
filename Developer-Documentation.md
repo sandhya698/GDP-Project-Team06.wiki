@@ -33,8 +33,8 @@
 •	Select New Terminal to open a terminal in VScode.<br>
 * _**Navigate to Server Directory:**_ In the terminal, type **cd server** and press Enter.
 * _**Install Server Dependencies**_: Run the command npm install in the terminal and press Enter. Wait for the installation to complete.
-* _** Start Server:**_ Run either **npm start** or **npm run dev command** in the terminal. You should see the output: **"listening on port: 1432"**.
-* _** Open New Terminal:**_ Click on **“+”** icon to open a new terminal in VS Code.
+* _**Start Server:**_ Run either **npm start** or **npm run dev command** in the terminal. You should see the output: **"listening on port: 1432"**.
+* _**Open New Terminal:**_ Click on **“+”** icon to open a new terminal in VS Code.
 * _**Navigate to Client Directory:**_ In the new terminal, type **cd client** and press Enter.
 * _**Install Client Dependencies:**_ Run the command **npm install** in the terminal and press Enter. 
 * _**Start Client:**_ Run the command **npm start** in the terminal. The application should open in a browser window.

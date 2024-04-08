@@ -16,7 +16,18 @@
 * _**Navigate to Server Directory:**_ In the new terminal, type **cd server** and press Enter.
 * _**Install Server Dependencies:**_ Run the command **npm install** in the terminal and press Enter. 
 
-**1. User Registration (Donor & Patient):**
+**1. User Registration & login (Donor & Patient):**
 
-Once the application is launched, we can see the home page. 
+Once the application is launched, we can see the home page.
+ 
 ![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/951111c3-79fc-433b-9065-ac88be8e73a9)
+
+On clicking the Transfuse Now button, it will direct to login. If the user is already registered, they can login by using their email address and password.
+
+![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/fef1d770-abb3-4130-84c4-024fc5c57f85)
+
+If the user is new to the application, needs to register to access it. While registering it is mandatory to provide user information like contact information, name, password, blood group and place of birth.
+
+
+
+

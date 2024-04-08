@@ -50,7 +50,7 @@ Aparna Marepally -
 
 Adding Users and Getting Online Users: Implemented mechanisms to add users to the system and retrieve a list of online users, allowing for dynamic interaction between users within the blood bank system.
 
-Sandhya Paladugu -
+Praveen Babu Narni  -
 * handling online status
 * handling chat messages via socket
 
@@ -58,7 +58,7 @@ Sandhya Paladugu -
 
 Handling Chat Messages via Socket: Implemented logic to handle chat messages sent and received via socket connections, ensuring seamless communication between users in real-time.
 
-Praveen Babu Narni -
+Sandhya Paladugu -
 * auto scroll of messages
 * display last message
 * fix auto display of new chat

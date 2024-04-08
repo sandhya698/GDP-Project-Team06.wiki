@@ -28,6 +28,7 @@ On clicking the Transfuse Now button, it will direct to login. If the user is al
 
 If the user is new to the application, needs to register to access it. While registering it is mandatory to provide user information like contact information, name, password, blood group and place of birth.
 
+![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/cf7baeca-784d-4219-96c7-6589f4e10ba7)
 
 
 

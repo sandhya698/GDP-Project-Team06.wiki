@@ -48,14 +48,14 @@ Pooja sri Ramineni -
 **Verification:**
 Access the "Forgot Password" page. Enter a registered email address. Check if the server sends a password reset email to the provided email address.
 
-Aparna Marepally -
+Chandra Venkata Vijaya Gopal Raju Kalidindi -
 * reset password connected to backend
 * UI changes to patient dashboard
 
 **Verification:**
 Log in as a patient user. Observe the patient dashboard for any UI changes such as layout adjustments, color schemes, or added functionalities.
 
-Chandra Venkata Vijaya Gopal Raju Kalidindi -
+Aparna Marepally -
 * faq page enhancements
 * about page enhancements
 

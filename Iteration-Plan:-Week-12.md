@@ -42,7 +42,7 @@ Pooja sri Ramineni -
 
 Send Message Function: Implemented the ability for users to send messages within the chat interface, facilitating communication between different stakeholders in the blood bank system.
 
-Sandhya Paladugu -
+Aparna Marepally -
 * socket setup for server
 * adding users and getting online users
 
@@ -50,7 +50,7 @@ Sandhya Paladugu -
 
 Adding Users and Getting Online Users: Implemented mechanisms to add users to the system and retrieve a list of online users, allowing for dynamic interaction between users within the blood bank system.
 
-Aparna Marepally -
+Sandhya Paladugu -
 * handling online status
 * handling chat messages via socket
 

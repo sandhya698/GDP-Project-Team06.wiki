@@ -26,7 +26,7 @@ Chandra Venkata Vijaya Gopal Raju Kalidindi -
 
 Added Scrolling to User Chats: Enabled scrolling within the user chats interface, ensuring users can navigate through their conversations efficiently, especially if the list of chats is long.
 
-Sandhya Paladugu -
+Manoj Vamanaguntla -
 * ability to list potentials users for new chat
 * updating current chat
 
@@ -34,7 +34,7 @@ Sandhya Paladugu -
 
 Updating Current Chat: Implemented real-time updates for the current chat interface, ensuring that users receive new messages promptly and can see any changes or additions to the conversation thread.
 
-Praveen Babu Narni -
+Pooja sri Ramineni -
 * get messages for selected chat
 * send message function
 
@@ -42,7 +42,7 @@ Praveen Babu Narni -
 
 Send Message Function: Implemented the ability for users to send messages within the chat interface, facilitating communication between different stakeholders in the blood bank system.
 
-Manoj Vamanaguntla -
+Sandhya Paladugu -
 * socket setup for server
 * adding users and getting online users
 
@@ -58,7 +58,7 @@ Aparna Marepally -
 
 Handling Chat Messages via Socket: Implemented logic to handle chat messages sent and received via socket connections, ensuring seamless communication between users in real-time.
 
-Pooja sri Ramineni -
+Praveen Babu Narni -
 * auto scroll of messages
 * display last message
 * fix auto display of new chat

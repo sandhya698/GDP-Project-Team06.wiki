@@ -31,7 +31,7 @@ If the user is new to the application, needs to register to access it. While reg
 ![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/cf7baeca-784d-4219-96c7-6589f4e10ba7)
 
 
-**1. Forgot Password (Donor & Patient):**
+**2. Forgot Password (Donor & Patient):**
 
 If the user forgot the password, password can be reset using the **forgot password** feature as follows.
 

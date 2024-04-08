@@ -2,7 +2,7 @@
 
 **Directions to set up a development environment:**
 
-**Go to the project repo:** [Project Repo](https://github.com/sandhya698/GDP-Project-Team06/wiki)
+**Go to the project repo:** [Project Repo](https://github.com/sandhya698/GDP-Project-Team06)
 
 * _**Download and Extract Files:**_ Download the zip file and extract its contents to the desired location.
 * _**Open Project in Visual Studio Code:**_ Launch Visual Studio Code and open the extracted project folder.

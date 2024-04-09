@@ -1,5 +1,4 @@
 **Improved Test Plan**
-**Introduction:**
 
 This test plan outlines the testing strategy for the Blood Bank System, focusing on donor and patient functionalities, administrative features, security, and user-friendliness. The goal is to ensure the system's functionality, security, and reliability in managing blood donations effectively.
 
@@ -31,96 +30,100 @@ Functional Requirements Document (FRD) for the Blood Bank System (functional req
 
 **Donor Functionality:**
 
-* The system MUST allow donors to register as users.
-* The system MUST allow registered donors to login.
-* The system MUST enable donors to recover their password.
-* The system MUST allow donors to manage their profiles.
-T* he system MUST enable donors to manage their blood donation requests.
+**General working cases:**
+
+* Donor successfully registers with valid information.
+* Donor logs in with valid credentials.
+* Donor updates their profile information.
+* Donor submits a blood donation request.
+
+**Edge/special working cases:**
+
+* Donor registers with maximum allowed length of fields.
+* Donor logs in with alphanumeric characters, special characters, and spaces in username/password.
+* Donor updates profile with special characters and spaces.
+
+**Error cases:**
+
+Attempted registration with an existing username results in appropriate error message.
+Invalid login credentials result in appropriate error message.
+Attempted profile update with invalid data results in appropriate error message.
+Accessing profile page without authentication results in access denied.
 
 **Patient Functionality:**
 
-* The system MUST allow patients to register as users.
-* The system MUST allow registered patients to login.
-* The system MUST enable patients to recover their password.* 
-* The system MUST allow patients to request blood with specific blood types.
-* The system MUST allow patients to manage their profiles.
-* The system MUST enable patients to manage their blood donation requests.
+**General working cases:**
+
+* Patient successfully registers with valid information.
+* Patient logs in with valid credentials.
+* Patient updates their profile information.
+* Patient requests blood with specific blood types.
+
+**Edge/special working cases:**
+
+* Patient registers with maximum allowed length of fields.
+* Patient logs in with alphanumeric characters, special characters, and spaces in username/password.
+* Patient updates profile with special characters and spaces.
+
+**Error cases:**
+
+* Attempted registration with an existing username results in appropriate error message.
+* Invalid login credentials result in appropriate error message.
+* Attempted profile update with invalid data results in appropriate error message.
+* Accessing profile page without authentication results in access denied.
 
 **Admin Functionality:**
 
-* The system MUST authorize admins with valid credentials.
-* The system MUST allow admins to administrate user profiles.
-* The system MUST enable admins to administrate donation relationships.
-* The system MUST provide admin dashboard functionality.
-* The system MUST allow admins to manage blood inventory.
+**General working cases:**
+
+* Admin successfully logs in with valid credentials.
+* Admin manages user profiles.
+* Admin manages donation relationships.
+* Admin accesses and utilizes the admin dashboard.
+* Admin manages blood inventory.
+
+**Edge/special working cases:**
+
+* Admin logs in with alphanumeric characters, special characters, and spaces in username/password.
+* Admin performs actions on maximum allowed length of fields.
+
+**Error cases:**
+
+* Invalid login credentials result in appropriate error message.
+* Attempted unauthorized access to admin features results in access denied.
 
 **Optional Features:**
 
-* The system SHOULD provide an assistance platform like live chat.
-* The system SHOULD offer FAQs to users.
-* The system MAY allow users to request blood by blood type.
-* The system MAY include a blood donation scheduler.
-* The system MAY implement a blood donation loyalty program.
+**Assistance Platform (Live Chat):**
 
-**Features to be Tested:**
+* Test functionality of live chat for customer support.
+* Evaluate response time and effectiveness of live chat assistance.
 
-**User Registration and Login:**
+**FAQs:**
 
-* Verify successful user registration with valid credentials.
-* Verify successful user login with valid credentials.
-* Test registration and login with maximum allowed length of username and password.
-* Test registration and login with alphanumeric characters, special characters, and spaces.
-* Attempt registration with an existing username and verify error message.
-* Attempt login with invalid username/password and verify error message.
+* Assess accessibility and usefulness of FAQs.
+* Verify FAQs cover common user queries comprehensively.
 
-**Password Reset:**
+**Blood Request by Blood Type:**
 
-* Verify successful password reset with valid username.
-* Verify receipt of reset code via email for password reset.
-* Test password reset with special characters in username.
-* Test password reset with an expired reset code.
-* Attempt password reset with invalid username and verify error message.
-* Attempt password reset with incorrect reset code and verify error message.
+* Test functionality of blood request by specific blood types.
+* Ensure correct handling of requests based on blood type.
 
-**Profile Management:**
+**Blood Donation Scheduler:**
 
-* Verify successful update of donor and patient profile information.
-* Verify updated profile information is displayed correctly.
-* Test profile updates with maximum allowed length of fields.
-* Test profile updates with special characters and spaces.
-* Attempt to update profile with invalid data and verify error message.
-* Attempt to access profile page without authentication and verify access is denied.
+* Evaluate functionality of the blood donation scheduler.
+* Test scheduling blood donation appointments and reminders.
 
-**Blood Donation Request:**
+**Blood Donation Loyalty Program:**
 
-* Verify successful blood donation request submission by patients.
-* Test blood donation requests with various blood types.
-* Verify successful management of blood donation requests by users.
-* Test unsuccessful blood donation request submission.
-* Test blood donation request management with different user roles.
-
-**Admin Functionality:**
-
-* Verify successful admin login with valid credentials.
-* Test admin authorization with different permission levels.
-* Verify successful administration of user profiles by admins.
-* Test administration of donation relationships.
-* * Verify functionality of admin dashboard.
-* Assess blood inventory management by admins.
-
-**Optional Features:**
-
-* Test functionality of assistance platform like live chat.
-* Verify accessibility and usefulness of FAQs.
-* Test blood request by blood type functionality.
-* Assess blood donation scheduler functionality.
-* Evaluate blood donation loyalty program features.
+* Assess features and functionality of the loyalty program.
+* Test enrollment, points accumulation, and rewards redemption.
 
 **Features not to be Tested:**
 
-* Blood Donation Scheduler
-* Blood Donation Loyalty Program
-* Offline Mode (Excluded due to resource constraints)
+* Blood Donation Scheduler: Excluded due to resource constraints.
+* Blood Donation Loyalty Program: Excluded due to resource constraints.
+* Offline Mode: Excluded due to resource constraints.
 
 **Approach:**
 
@@ -140,4 +143,4 @@ T* he system MUST enable donors to manage their blood donation requests.
 
 * Detailed test cases and test scripts for each functionality.
 * Test reports including pass/fail criteria, issues encountered, and their resolutions.
-* This improved test plan provides a comprehensive strategy for testing the Blood Bank System, covering critical functionalities to ensure its reliability, security, and user-friendliness.
+* This improved test plan provides a comprehensive strategy for testing the Blood Bank System, covering critical functionalities with detailed test cases to ensure its reliability, security, and user-friendliness.

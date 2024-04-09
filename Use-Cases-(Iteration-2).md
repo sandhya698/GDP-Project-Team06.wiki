@@ -48,7 +48,7 @@
 
 &emsp; * Goal: Patients want to schedule a blood donation appointment.<br>
 &emsp; * User inputs: Preferred date and time for donation.<br>
-&emsp; * System actions: Schedules the appointment, updates the donor's calendar.<br>
+&emsp; * System actions: Schedules the appointment.<br>
 &emsp; * Expected output: Confirmation of the scheduled appointment.<br>
 
 **8. Admin Authentication:**

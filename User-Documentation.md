@@ -55,6 +55,49 @@ Once the password changed successfully, we can see an alert showing **password c
 
 ![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/9ebfa10c-b835-4404-96d1-f950108cbad5)
 
+**3. Profile Management (Donor & Patient):**
+
+After logging in with the valid credentials, donor/patient can view/update their profile as follows.
+
+Once the user is logged in, click on settings and proceed to profile. Here user can update their username, email and phone number after clicking on edit.
+
+![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/d5789fbc-aba7-480f-a6a8-9a72546475f2)
+
+User can reset their password from security tab with the help of existing password.
+
+![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/ede83dbd-ed9a-468c-af01-d9231e3a9cb7)
+
+**4. Blood Donation Request Management (Donor):**
+
+A donor can donate their blood through **Donate Blood** feature once they are logged in. Here the username and Blood group remains the same which were updated on the profile, if the donor is having any disease, they can update it on the space provided which is optional. The blood donation process requires the units of blood, donor can donate. By providing required details, donor can initiate blood donation. 
+
+![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/f5ce98d4-71c7-41c4-9007-15b61567c350)
+
+**5.  Blood Donation Request (Patient):**
+
+A patient can request for the blood through **Blood Request** feature once they are logged in. Here the username and Blood group remains the same which were updated on the profile, if the patient is having any disease, they can update it on the space provided which is optional. The blood request process requires the units of blood, patient needed. By providing required details, patient can initiate blood request.
+
+![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/a264e773-dae5-49b0-9a86-354594dc2d81)
+
+
+**6. Appointment Scheduling (Patient & Donor):**
+
+While requesting/donating the blood, user can mention their available time by selecting the calendar in the field at Appointment slot. Here each time slot has 5 maximum number of appointments. Appointments are available with the frequency of an hour from 09:00AM to 05:00PM.
+
+![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/46a64911-c243-4230-ad53-0acb5a443028)
+  
+**7. Customer Support (Admin):**
+
+If there any issues faced by the users, they can seek assistance of the admin through live chat feature which is provided. Recent chats can be accessed on My Chats tab and the online admins are available in the Transfusers tab.
+
+![image](https://github.com/sandhya698/GDP-Project-Team06/assets/67727966/09193ff6-1f83-44d2-8afe-f6f134d8a510)
+
+
+
+
+
+
+
 
 
 

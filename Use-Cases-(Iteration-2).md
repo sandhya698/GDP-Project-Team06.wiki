@@ -44,7 +44,7 @@
 &emsp; * System actions: Sends the request to admin, updates request status.<br>
 &emsp; * Expected output: Confirmation of request sent.<br>
 
-**7. Appointment Scheduling (Patient):**
+**7. Appointment Scheduling (Patient & Donor):**
 
 &emsp; * Goal: Patients want to schedule a blood donation appointment.<br>
 &emsp; * User inputs: Preferred date and time for donation.<br>
